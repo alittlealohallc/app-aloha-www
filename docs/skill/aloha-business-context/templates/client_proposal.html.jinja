@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Proposal — {{ client_name }}</title>
+<style>
+  @import url('https://fonts.bunny.net/css?family=chakra-petch:400,500i,600i|sarina');
+
+  :root {
+    --green: #008000;
+    --green-soft: rgba(0,128,0,0.29);
+    --gold: #F4B861;
+    --purple: #C96AFF;
+    --ink: #1a1a1a;
+    --paper: #fffdf8;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Chakra Petch', sans-serif;
+    font-size: 15px;
+    line-height: 1.55;
+  }
+
+  .sheet {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 56px 48px 40px;
+  }
+
+  /* ---------- Header ---------- */
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 24px;
+    margin-bottom: 8px;
+  }
+
+  .title {
+    font-family: Charter, 'Bitstream Charter', Georgia, serif;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 40px;
+    color: var(--green);
+    margin: 0 0 6px;
+  }
+
+  .contact-line {
+    font-family: 'Chakra Petch', sans-serif;
+    font-style: italic;
+    font-weight: 500;
+    font-size: 12.5px;
+    color: var(--green);
+    margin: 0 0 28px;
+  }
+
+  .logo {
+    text-align: center;
+    flex-shrink: 0;
+  }
+
+  .logo svg { width: 84px; height: 84px; display: block; margin: 0 auto; }
+
+  .logo .script {
+    font-family: 'Sarina', cursive;
+    color: var(--gold);
+    line-height: 1.05;
+    margin-top: -6px;
+  }
+  .logo .script .a-little { display: block; font-size: 15px; }
+  .logo .script .aloha { display: block; font-size: 30px; margin-top: -2px; }
+
+  .logo .badge {
+    font-family: 'Chakra Petch', sans-serif;
+    font-weight: 600;
+    font-style: italic;
+    font-size: 8.5px;
+    letter-spacing: 0.5px;
+    color: var(--gold);
+    -webkit-text-stroke: 0.3px var(--purple);
+    margin-top: 4px;
+  }
+
+  /* ---------- Meta / client box ---------- */
+  .meta-row {
+    display: flex;
+    gap: 24px;
+    margin: 28px 0 32px;
+  }
+
+  .box {
+    flex: 1;
+    border: 1.5px solid var(--green-soft);
+    border-radius: 10px;
+    padding: 16px 18px;
+  }
+
+  .box .label {
+    font-family: Charter, serif;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 11px;
+    color: var(--green);
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+    display: block;
+    margin-bottom: 2px;
+  }
+
+  .box .value { font-weight: 500; margin-bottom: 8px; }
+  .box .value:last-child { margin-bottom: 0; }
+
+  /* ---------- Section headings ---------- */
+  h2 {
+    font-family: Charter, serif;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 18px;
+    color: var(--green);
+    border-bottom: 2px solid var(--green-soft);
+    padding-bottom: 6px;
+    margin: 34px 0 12px;
+  }
+
+  ul { margin: 0; padding-left: 20px; }
+  li { margin-bottom: 5px; }
+
+  .summary { font-size: 15.5px; margin: 4px 0 0; }
+
+  /* ---------- Pricing table ---------- */
+  table { width: 100%; border-collapse: collapse; margin-top: 6px; }
+  th {
+    text-align: left;
+    font-family: Charter, serif;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 12px;
+    color: var(--green);
+    text-transform: uppercase;
+    border-bottom: 2px solid var(--green);
+    padding: 6px 8px;
+  }
+  th:last-child, td:last-child { text-align: right; }
+  td { padding: 8px 8px; border-bottom: 1px solid var(--green-soft); }
+  tfoot td {
+    border-bottom: none;
+    border-top: 2px solid var(--green);
+    font-weight: 700;
+    font-style: italic;
+    font-family: Charter, serif;
+    color: var(--green);
+    font-size: 16px;
+    padding-top: 10px;
+  }
+
+  /* ---------- What you keep callout ---------- */
+  .callout {
+    margin-top: 34px;
+    padding: 16px 20px;
+    border-left: 4px solid var(--gold);
+    background: rgba(244,184,97,0.09);
+    border-radius: 0 8px 8px 0;
+  }
+  .callout p { margin: 0; }
+
+  /* ---------- Footer ---------- */
+  .footer {
+    margin-top: 40px;
+    padding-top: 18px;
+    border-top: 2px solid var(--green-soft);
+    text-align: center;
+  }
+  .footer .mahalo {
+    font-family: Charter, serif;
+    font-style: italic;
+    color: var(--green);
+    font-size: 17px;
+    margin: 0 0 4px;
+  }
+  .footer .fine {
+    font-style: italic;
+    color: var(--green);
+    font-size: 11.5px;
+    margin: 0;
+  }
+
+  @media print {
+    body { background: white; }
+    .sheet { padding: 24px 6px; }
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <div class="header">
+    <div>
+      <p class="title">PROPOSAL</p>
+      <p class="contact-line">A Little Aloha LLC ~ hello@alittlealoha.pro ~ +1&nbsp;385&nbsp;414&nbsp;2779 ~ alittlealoha.pro</p>
+    </div>
+    <div class="logo">
+      <svg viewBox="0 0 2087.5 2087.5" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="1043.75" cy="1043.75" r="893.75" fill="none" stroke="#008000" stroke-width="61.13"/>
+        <g transform="matrix(0.98633,0,0,1,18.454031,0)">
+          <path d="M795.833,545.833C1161.475,545.833 1300,756.85 1350,831.25C258.333,234.817 -38.525,1795.833 795.833,1766.667C430.191,1766.667 138.154,1493.113 133.333,1156.25C129.166,865.183 430.191,545.833 795.833,545.833Z" fill="#008000" stroke="#008000" stroke-width="11.13"/>
+        </g>
+        <path d="M549.092,1811.696C406.717,1720.334 365.592,1562.463 336.334,1480.154C967.213,1928.325 2216.984,1307.833 1518.48,1807.696C1317.638,1951.421 734.238,1930.508 549.092,1811.7L549.092,1811.696Z" fill="#008000" stroke="#008000" stroke-width="11.13"/>
+        <g transform="matrix(0.978461,0,0,1,26.327836,0)">
+          <path d="M371.108,1459.113C286.865,885.627 702.88,812.976 776.495,810.709C535.183,1021.47 567.006,1252.269 677.892,1441.283C805.975,1659.609 1687.04,1727.491 897.11,1912.487C671.123,1965.41 396.648,1632.95 371.108,1459.113Z" fill="#008000" stroke="#008000" stroke-width="11.06"/>
+        </g>
+        <path d="M729.688,959.133C893.051,714.495 1137.313,752.087 1203.542,794.004C935.805,774.075 863.938,987.183 831.171,1137.337C772.883,1404.441 1133.567,1855.083 1615.6,1696.716C1416.896,1834.216 1216.246,1998.208 966.062,1772.578C519.399,1369.753 659.504,1064.228 729.683,959.136L729.687,959.132L729.688,959.133Z" fill="#008000" stroke="#008000" stroke-width="11.13"/>
+        <path d="M1468.029,1707.942C1121.483,1649.959 1003.067,1486.13 962.475,1448.546C1279.212,1632.492 1519.342,1595.113 1697.417,1537.558C2015.921,1434.621 1587.838,1727.987 1468.025,1707.941L1468.029,1707.941L1468.029,1707.942Z" fill="#008000" stroke="#008000" stroke-width="11.13"/>
+      </svg>
+      <div class="script">
+        <span class="a-little">a little</span>
+        <span class="aloha">Aloha</span>
+      </div>
+      <div class="badge">PRO SERVICES · EST 2026</div>
+    </div>
+  </div>
+
+  <div class="meta-row">
+    <div class="box">
+      <span class="label">Prepared For</span>
+      <div class="value">{{ client_name }}</div>
+      <span class="label">Date</span>
+      <div class="value">{{ date }}</div>
+    </div>
+    <div class="box">
+      <span class="label">Free Consultation</span>
+      <div class="value">{{ consultation_date }}</div>
+      <span class="label">Payment Terms</span>
+      <div class="value">50% deposit · balance on completion</div>
+    </div>
+  </div>
+
+  <h2>Summary</h2>
+  <p class="summary">{{ one_line_summary }}</p>
+
+  <h2>Scope of Work</h2>
+  <ul>
+    {% for item in scope_included %}
+    <li>{{ item }}</li>
+    {% endfor %}
+  </ul>
+
+  <h2>Not Included</h2>
+  <ul>
+    {% for item in scope_excluded %}
+    <li>{{ item }}</li>
+    {% endfor %}
+  </ul>
+
+  <h2>Pricing</h2>
+  <table>
+    <thead><tr><th>Service</th><th>Price</th></tr></thead>
+    <tbody>
+      {% for line in pricing_lines %}
+      <tr><td>{{ line.service }}</td><td>{{ line.price }}</td></tr>
+      {% endfor %}
+    </tbody>
+    <tfoot><tr><td>Total</td><td>{{ total_price }}</td></tr></tfoot>
+  </table>
+
+  <h2>Timeline</h2>
+  <p>{{ timeline }}</p>
+
+  <h2>Payment Terms</h2>
+  <ul>
+    <li>50% non-refundable deposit due to schedule (projects over $300)</li>
+    <li>Balance due on completion or within 14 days of invoice</li>
+    <li>Payment via Square or PayPal; Wise bank transfer for international clients</li>
+  </ul>
+
+  <div class="callout">
+    <p><strong>What you keep:</strong> a full documentation package — a written
+    record of what was built and how it works. Code and docs are yours to
+    keep; minimal vendor lock-in (hosting commonly runs on Cloudflare).</p>
+  </div>
+
+  <div class="footer">
+    <p class="mahalo">Mahalo,</p>
+    <p class="fine">A Little Aloha LLC ~ hello@alittlealoha.pro ~ +1 385 414 2779 ~ alittlealoha.pro</p>
+  </div>
+
+</div>
+</body>
+</html>

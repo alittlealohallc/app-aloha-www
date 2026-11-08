@@ -1,0 +1,22 @@
+{
+  "extends": [
+    "html-validate:recommended"
+  ],
+  "rules": {
+    "no-inline-style": "error",
+    "void-style": "off",
+    "no-trailing-whitespace": "off",
+    "form-dup-name": [
+      "error",
+      {
+        "shared": [
+          "radio",
+          "button",
+          "reset",
+          "submit",
+          "checkbox"
+        ]
+      }
+    ]
+  }
+}

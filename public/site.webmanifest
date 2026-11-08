@@ -1,6 +1,11 @@
 {
   "name": "A Little Aloha LLC",
   "short_name": "A Little Aloha",
+  "description": "Hosting, websites, code, documentation, and DNS/DHCP/IPAM engineering for small businesses. Flat fees, honest recommendations, and a free consultation.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#0d1117",
+  "theme_color": "#0d1117",
   "icons": [
     {
       "src": "/assets/favicon/icon-192.png",
@@ -12,9 +17,5 @@
       "sizes": "512x512",
       "type": "image/png"
     }
-  ],
-  "theme_color": "#008000",
-  "background_color": "#fffdf8",
-  "display": "standalone",
-  "start_url": "/"
+  ]
 }

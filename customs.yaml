@@ -1,64 +1,92 @@
-# customs.yaml — source of truth for this build
+# customs.yaml - source of truth for this build (v2 redesign, variant "Aurora")
 
-# ── PROJECT IDENTITY ─────────────────────────────────────────────────────────
+# -- PROJECT IDENTITY (naming standard: <prefaceId>-<clientId>-<projectId>) ----
 prefaceId: "app"
 clientId: "aloha"
-appId: "www"
+projectId: "www"
 tier: "1"
 
-# ── SITE METADATA ────────────────────────────────────────────────────────────
+# -- SITE METADATA -------------------------------------------------------------
 site_name: "A Little Aloha LLC"
-site_tagline: "Enterprise-grade IT. Solo-practice pricing."
-site_description: "25+ years of enterprise infrastructure experience, applied to your small business. Hosting, code review, documentation, and website builds — flat-fee, fully documented."
+site_dba: "Pro Services With A Little Aloha"
+site_tagline: "Simple solutions to complex technical problems."
+site_description: "Hosting, websites, code, documentation, and DNS/DHCP/IPAM engineering for small businesses. Flat fees, honest recommendations, and a free consultation."
 domain: "alittlealoha.pro"
 
-# ── AUTHOR / OWNER INFORMATION ───────────────────────────────────────────────
+# -- AUTHOR / OWNER ------------------------------------------------------------
 author_name: "Kent Schaeffer"
 author_role: "Sole Member/Owner"
-contact_email: "kent@alittlealoha.pro"
+contact_email: "hello@alittlealoha.pro"
+fallback_contact_email: "hello@alittlealoha.pro"
 linkedin_url: "https://www.linkedin.com/company/a-little-aloha-llc"
 github_url: "https://github.com/alittlealohallc"
+location: "West Valley City, Utah, USA"
+maps_url: "https://maps.apple.com/?q=West+Valley+City,+Utah"
 
-
-# ── DESIGN ────────────────────────────────────────────────────────────────────
+# -- DESIGN --------------------------------------------------------------------
 design_source: "client-supplied"
+variant: "Aurora v2.3"
+theme: "dark"
+logo: "brand/pro-with-a-little-aloha-clear-shadow.svg"   # logo only; no Charter or Sarina on the site
+box_style: "black 1px border, fill slightly lighter than page, colored light glowing behind (box-shadow)"
 colors:
+  bg: "#0d1117"
+  box: "#161c25"
+  border: "#000000"
+  text: "#e6edf3"
+  text_muted: "#a8b2be"
   primary: "#008000"
-  bg: "#fffdf8"
-  surface: "#ffffff"
-  text: "#1a1a1a"
-  text_muted: "#5a5a52"
-  border: "#e7e2d6"
+  green: "#3fb950"
+  gold: "#f4b861"
+  purple: "#c58bff"
+  teal: "#2dd4bf"
 fonts:
-  heading: "Charter, Georgia, serif"
-  body: "Chakra Petch (fonts.bunny.net)"
-  ui: "Sarina (fonts.bunny.net) — script accent only, not for body/nav"
+  heading: "Chakra Petch (self-hosted woff2, OFL)"
+  body: "Chakra Petch (self-hosted woff2, OFL)"
+hero_image:
+  source: "https://unsplash.com/photos/sea-waves-ceITO2rlDgc"
+  credit: "Silas Baisch, Unsplash License"
+  files: ["public/assets/img/hero-1600.webp", "public/assets/img/hero-800.webp"]
 
-# ── CONTENT SCOPE ─────────────────────────────────────────────────────────────
+# -- CONTENT SCOPE -------------------------------------------------------------
 pages:
   - name: "Home"
     slug: "/"
-    sections: ["Hero", "Services", "About", "Contact"]
-fallback_contact_email: "hello@alittlealoha.pro"
+    sections: ["Hero", "Services", "Pricing", "Why", "Process", "FAQ", "Contact"]
+menu: ["Services", "Pricing", "Process", "FAQ", "Contact"]
+selling_points: ["Free consultation", "Written recommendation", "Full documentation", "You own it", "No ads, ever", "Minimal vendor lock-in", "Direct access to the engineer", "Optional Care Plans"]
+advertised_services: ["Internet Hosting", "Website Development", "Code and Automation", "Process and Documentation", "DDI (DNS, DHCP, IPAM)"]
+pricing_display_policy: "Tabbed plan cards show broad ranges with checkboxes; founding-client rate and regular price shown on intro-class offerings; Help Me Choose quiz narrows a range by goal; exact tiers only after consultation."
+pricing_source: "pricing/pricing-data.json (managed with node scripts/pricing.mjs; never edit prices by hand)"
+pricing_model: "v7.1: fixed price per solution or artifact (never hourly; effort estimates are an internal cross-check); founding prices 60% of regular for the first 10 signed engagements or 6 months; Care Plans are service levels with a Tue-Thu 10am-2pm Mountain support window"
+payments:
+  published: ["Square (card, ACH invoice)", "PayPal"]
+  international: "Wise bank transfer"
+  not_published: ["cash (accepted privately)"]
+  dropped: ["Venmo"]
+  card_fees: "absorbed in price"
 
-# ── CONTACT FORM ──────────────────────────────────────────────────────────────
+# -- CONTACT FORM --------------------------------------------------------------
 contact_form:
   needed: true
-  fields: ["name", "email", "message", "attachment (optional file upload)"]
-  file_upload_needed: true
+  fields: ["name", "email", "business", "service (checkboxes, multiple)", "message"]
+  service_options: ["Internet Hosting", "Website Development", "Code and Automation", "Process and Documentation", "DDI (DNS, DHCP, IPAM)", "Tech Package", "Care Plan", "Other - describe in Message"]
+  honeypot: "_gotcha inside a hidden div"
+  file_upload_needed: false
   integration_pattern: "vanilla-js-ajax"
   formspree_endpoint: "https://formspree.io/f/xyegjpzq"
 
-# ── DEPLOYMENT ────────────────────────────────────────────────────────────────
-cloudflare_project_name: "app-aloha-www"
-github_repo_created: false
+# -- DEPLOYMENT ----------------------------------------------------------------
+github_repo: "https://github.com/alittlealohallc/app-aloha-www.git"
+github_repo_created: true
+cloudflare_project_name: "app-aloha-www"   # equals the repo name; must match wrangler.jsonc "name"
 
-# ── SECRETS APPROACH ─────────────────────────────────────────────────────────
+# -- SECRETS -------------------------------------------------------------------
 secrets_store: "github-actions+wrangler"
 
-# ── STANDARDS VERIFICATION ────────────────────────────────────────────────────
-standards_verified_on: "2026-08-14"
-wcag_version_confirmed: "2.2 AA (2.1 AA is the more common legal baseline; targeting 2.2 AA)"
+# -- STANDARDS VERIFICATION ----------------------------------------------------
+standards_verified_on: "2026-10-30"
+wcag_version_confirmed: "2.2 AA (current W3C Recommendation; WCAG 3.0 still a draft)"
 core_web_vitals_confirmed: true
-wrangler_version_pinned: "^4.120.0"
-node_version_pinned: "22"
+wrangler_version_pinned: "4.153.0"
+node_version_pinned: "24"

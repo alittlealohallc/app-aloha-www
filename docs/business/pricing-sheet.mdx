@@ -1,0 +1,612 @@
+---
+title: "Complete Service Pricing Reference"
+business: "A Little Aloha LLC"
+dba: "Pro Services With A Little Aloha"
+owner: "Kent Schaeffer"
+location: "West Valley City, Utah"
+created: "2026-03-21"
+updated: "2026-10-30"
+version: "7.1"
+type: "internal-reference"
+visibility: "INTERNAL USE ONLY"
+---
+
+# Complete Service Pricing Reference (Internal)
+
+This document contains ALL services offered by A Little Aloha LLC,
+including non-advertised and specialized secondary services. This is
+for internal reference and quote generation only. Do not distribute
+externally as a complete catalog.
+
+---
+
+## Advertised Service Areas (Primary)
+
+These areas appear in the customer-facing pricing sheet. See that
+document for public-facing presentation.
+
+| Area Key | Area Name | Description |
+|---|---|---|
+| hosting | Internet Hosting | Hosting setup, migration, DNS, server provisioning |
+| website | Website Development | Website design, dev, email setup, page additions |
+| code | Code & Automation | Code review, automation scripting, app builds |
+| process | Process & Documentation | Documentation, process design, ghostwriting |
+| ddi | DDI (DNS, DHCP, IPAM) | Infrastructure audits, cleanup, design, and automation for DNS, DHCP, and IP address management |
+
+---
+
+## Non-Advertised Service Areas (Secondary)
+
+Offered on request only. Not included in marketing materials. Use
+discretion when presenting these options to qualified clients.
+
+| Area Key | Area Name | Description |
+|---|---|---|
+| security | Security | Hardening, vulnerability scans, access control |
+| onsite | On-Site Services | PC/network troubleshooting, installations |
+| advisory | Professional Advisory | Fractional IT advisory, strategic consulting |
+| design | Design & Graphics | Logo, branding, print materials, digital assets |
+| product | Product Intermediary | Hardware sourcing, materials procurement |
+
+---
+
+## Public Display Policy and Help Me Choose Mapping (v7.0)
+
+Price tables discourage prospects from starting a conversation. The public website shows **broad ranges on tabbed plan cards**, never a tier table. Exact tiers are shared after the free consultation (or on request) in the customer pricing sheet and the written recommendation.
+
+**Founding-client rates.** Intro-class offerings (websites, hosting setup and migration, Tech Package) are shown at a founding rate for the first 10 signed engagements or 6 months, whichever comes first, with the regular price beside it. Professional-class offerings (DDI, documentation, code and automation, DNS plan, Linux server, Care Plans) are always at the regular price. Founding discounts never apply to recurring Care Plans.
+
+**Single source:** `pricing/pricing-data.json` in the private docs repo holds the regular tier prices, internal effort estimates, and the service-level definitions. Run `node scripts/pricing.mjs` to change a price; it updates the website, both sheets, both plans, and the skill together and writes a pricing worksheet for each edit. The blocks below are generated. Do not edit them by hand.
+
+**Help Me Choose (pop-up quiz, three questions):** goal sets the level (Value, Pro, Business, Enterprise), then service category, then service. The result is a band from the chosen tier price to the next tier price, labeled an estimate, never a quote.
+
+{/* pricing:begin public-mapping */}
+
+| Category | Key | Offering | Value | Pro | Business | Enterprise | Public range |
+|---|---|---|---|---|---|---|---|
+| Websites | site-package | Website Package | $600 | $900 | $1,300 | $4,000+ | $600–$4,000+ |
+| Websites | site-custom | Website Development & Hosting | $700 | $1,200 | $1,900 | $5,000+ | $700–$5,000+ |
+| Hosting & DNS | host-setup | Hosting Setup & Migration | $240 | $400 | $650 | $2,000+ | $240–$2,000+ |
+| Hosting & DNS | dns-plan | DNS/Domain Architecture Services | $150 | $350 | $550 | $900+ | $150–$900+ |
+| Hosting & DNS | linux | Linux Server Setup | $350 | $550 | $900 | $1,800+ | $350–$1,800+ |
+| Code & Automation | code-review | Code Review & Automation | $200 | $400 | $800 | $2,000+ | $200–$2,000+ |
+| Documentation | docs | Process & Documentation | $180 | $450 | $1,100 | $2,500+ | $180–$2,500+ |
+| DDI | ddi-audit | DDI Infrastructure Audit | $250 | $650 | $1,250 | $3,000+ | $250–$3,000+ |
+| Tech Review | tech-package | Tech Package | $180 | $360 | $700 | $2,500+ | $180–$2,500+ |
+| Care Plans | care-hosting | Hosting Care Plan | $100 | $200 | $400 | $800 | $100–$800/mo |
+| Care Plans | care-website | Website Care Plan | $100 | $200 | $400 | $800 | $100–$800/mo |
+| Care Plans | care-writing | Technical Writing Care Plan | $100 | $200 | $400 | $800 | $100–$800/mo |
+| Care Plans | care-code | Code & Automation Care Plan | $100 | $200 | $400 | $800 | $100–$800/mo |
+| Care Plans | care-ddi | DDI Support Care Plan | $100 | $200 | $400 | $800 | $100–$800/mo |
+
+{/* pricing:end public-mapping */}
+
+---
+
+## Ad-Hoc Consultation Policy (All Areas)
+
+**Free Scoping & Review Consultations**
+
+Included at every project stage — virtual or on-site within 45 miles.
+Limited to **90 minutes per session**.
+
+Included at no charge for:
+- **Initial Engagement:** Determine fit and outline approach.
+- **Scope Clarification:** Refine requirements as they emerge (iterative).
+- **Stage Gates:** Design reviews, milestone checkpoints, final acceptance walkthroughs.
+- **New Service Starts:** Kickoff discussions for additional services under existing contracts.
+
+**Time Cap:** 90 minutes (1.5 hours) per consultation. If deeper discussion is
+required, transition to paid Technical Strategy Session or activate Care Plan.
+
+---
+
+## Care Plans (All Areas)
+
+Ongoing managed services priced per service category and tier.
+
+**Delivery Models:**
+- **Remote:** All work performed off-site. No travel fee.
+- **On-Site:** Work at client location. Travel waived within 45 miles.
+  Beyond 45 miles: $1.00/mile round trip.
+
+**Bundle Discount:** Combine 3 or more Aloha Care Plans and receive
+**20% off** total monthly cost.
+
+The five primary plans are fixed monthly service levels (see below). The four secondary plans (Security, Tech Maintenance, Technical Advisory, Design) keep the earlier $50 / $100 / $200 / $400 track until they are reviewed. On-Site = 2x Remote.
+On-Site = 2x Remote. {/* pricing:begin care-plans */}
+
+Care Plans keep a solution running for a fixed monthly price. Each plan covers monitoring and upkeep plus a set number of requests per month. A request is one small, well-defined task. Unused requests do not roll over. Support window: Tuesday to Thursday, 10am to 2pm Mountain Time. A support day is a Tuesday, Wednesday, or Thursday. Requests received outside the window are answered in the next window. Critical issues (site offline, security incident) are acknowledged by email within 1 business day, Monday to Friday, and fixed in the next support window. On-site is 2x remote. Combine 3 or more plans for 20% off. Founding-client discounts never apply to recurring plans.
+
+**Hosting Care Plan** (Primary): Uptime monitoring, backup verification, and hosting or DNS changes.
+
+| Tier | Price per month | On-site | Requests | Response | Review | Effort (hrs, internal) | Implied $/hr |
+|---|---|---|---|---|---|---|---|
+| Value | $100 | $200 | 2 | within 2 support days | none | 1.5 | $67 |
+| Pro | $200 | $400 | 4 | within 1 support day | quarterly 30-minute review | 2.75 | $73 |
+| Business | $400 | $800 | 8 | same support day for requests before noon | monthly 30-minute review | 5 | $80 |
+| Enterprise | $800 | $1,600 | 16 | same support day, priority | monthly review, planned maintenance windows, critical-issue acknowledgement within 1 business day | 9.5 | $84 |
+
+**Website Care Plan** (Primary): Uptime monitoring, backups, software updates and security patches, and content changes.
+
+| Tier | Price per month | On-site | Requests | Response | Review | Effort (hrs, internal) | Implied $/hr |
+|---|---|---|---|---|---|---|---|
+| Value | $100 | $200 | 2 | within 2 support days | none | 1.5 | $67 |
+| Pro | $200 | $400 | 4 | within 1 support day | quarterly 30-minute review | 2.75 | $73 |
+| Business | $400 | $800 | 8 | same support day for requests before noon | monthly 30-minute review | 5 | $80 |
+| Enterprise | $800 | $1,600 | 16 | same support day, priority | monthly review, planned maintenance windows, critical-issue acknowledgement within 1 business day | 9.5 | $84 |
+
+**Technical Writing Care Plan** (Primary): A periodic review of your documents for stale content, plus document and diagram updates.
+
+| Tier | Price per month | On-site | Requests | Response | Review | Effort (hrs, internal) | Implied $/hr |
+|---|---|---|---|---|---|---|---|
+| Value | $100 | $200 | 2 | within 2 support days | none | 1.5 | $67 |
+| Pro | $200 | $400 | 4 | within 1 support day | quarterly 30-minute review | 2.75 | $73 |
+| Business | $400 | $800 | 8 | same support day for requests before noon | monthly 30-minute review | 5 | $80 |
+| Enterprise | $800 | $1,600 | 16 | same support day, priority | monthly review, planned maintenance windows, critical-issue acknowledgement within 1 business day | 9.5 | $84 |
+
+**Code & Automation Care Plan** (Primary): Dependency and security-update checks, plus reviews, fixes, and script updates.
+
+| Tier | Price per month | On-site | Requests | Response | Review | Effort (hrs, internal) | Implied $/hr |
+|---|---|---|---|---|---|---|---|
+| Value | $100 | $200 | 2 | within 2 support days | none | 1.5 | $67 |
+| Pro | $200 | $400 | 4 | within 1 support day | quarterly 30-minute review | 2.75 | $73 |
+| Business | $400 | $800 | 8 | same support day for requests before noon | monthly 30-minute review | 5 | $80 |
+| Enterprise | $800 | $1,600 | 16 | same support day, priority | monthly review, planned maintenance windows, critical-issue acknowledgement within 1 business day | 9.5 | $84 |
+
+**DDI Support Care Plan** (Primary): DNS and DHCP health checks and record or scope changes.
+
+| Tier | Price per month | On-site | Requests | Response | Review | Effort (hrs, internal) | Implied $/hr |
+|---|---|---|---|---|---|---|---|
+| Value | $100 | $200 | 2 | within 2 support days | none | 1.5 | $67 |
+| Pro | $200 | $400 | 4 | within 1 support day | quarterly 30-minute review | 2.75 | $73 |
+| Business | $400 | $800 | 8 | same support day for requests before noon | monthly 30-minute review | 5 | $80 |
+| Enterprise | $800 | $1,600 | 16 | same support day, priority | monthly review, planned maintenance windows, critical-issue acknowledgement within 1 business day | 9.5 | $84 |
+
+{/* pricing:end care-plans */}
+
+### Aloha Security Care Plan (Secondary - Internal)
+
+| Tier | Remote | On-Site | Limit (Per Month) |
+|---|---|---|---|
+| Value | $50 | $100 | 1 audit/scan cycle |
+| Pro | $100 | $200 | 2 audit/scan cycles |
+| Business | $200 | $400 | 4 audit/scan cycles + remediation |
+| Enterprise | $400 | $800 | 8 audit/scan cycles |
+
+One cycle = one security review, patch verification, or vulnerability scan with findings report.
+
+### Aloha Tech Maintenance Care Plan (Secondary - Internal)
+
+| Tier | Remote | On-Site | Limit (Per Month) |
+|---|---|---|---|
+| Value | $50 | $100 | 4 remote checks OR 1 on-site visit |
+| Pro | $100 | $200 | 8 remote checks OR 2 on-site visits |
+| Business | $200 | $400 | 16 remote checks OR 4 on-site visits |
+| Enterprise | $400 | $800 | 32 remote checks OR 8 on-site visits |
+
+Remote checks are 30 minutes each. On-site visits include travel within 45 miles.
+
+### Aloha Technical Advisory Care Plan (Secondary - Internal)
+
+| Tier | Remote | On-Site | Limit (Per Month) |
+|---|---|---|---|
+| Value | $50 | $100 | 4 remote sessions (1 hr each) OR 1 on-site (2 hr) |
+| Pro | $100 | $200 | 8 remote sessions OR 2 on-site sessions |
+| Business | $200 | $400 | 16 remote sessions OR 4 on-site sessions |
+| Enterprise | $400 | $800 | 32 remote sessions OR 8 on-site sessions |
+
+Sessions cover strategic consultation, architecture review, or planning meetings.
+
+### Aloha Design Care Plan (Secondary - Internal)
+
+| Tier | Remote | On-Site | Limit (Per Month) |
+|---|---|---|---|
+| Value | $50 | $100 | 5 design hours OR 5 graphic assets |
+| Pro | $100 | $200 | 10 design hours OR 10 graphic assets |
+| Business | $200 | $400 | 20 design hours OR 20 graphic assets |
+| Enterprise | $400 | $800 | 40 design hours + priority turnaround |
+
+One graphic asset = single image, flyer, slide, or social post. Design
+hours include concept work, revisions, and final file preparation.
+
+---
+
+## Complete A La Carte Offerings
+
+Individual deliverables available outside Packages or Care Plans.
+Primary offerings are advertised. Secondary offerings are available on
+request.
+
+{/* pricing:begin internal-offerings */}
+
+INTERNAL CROSS-CHECK ONLY. Prices are fixed per artifact or solution and are never built from, quoted in, or billed by the hour. Effort estimates and these reference rates only test whether a fixed price is realistic. They are not published.
+
+Internal estimating reference (per hour, never published): DDI $125, documentation $90, code and automation $100, DNS, Linux, and hosting care $100, intro lines $100. Founding-client prices: ON, 60% of regular for the first 10 signed engagements or 6 months, whichever comes first (intro-class offerings, Value to Business tiers).
+
+**Websites: Website Development & Hosting** (intro line, founding prices apply)
+
+| Id | Offering | Tier | Regular price | Founding price | Effort estimate (hrs, internal) | Implied $/hr (internal check) | Scope |
+|---|---|---|---|---|---|---|---|
+| `site-custom` | WD-001 Website Development & Hosting | Value | $1,200 | $700 | 12 | $100 | Starter, 1 page, 1-3 sections |
+| `site-custom` | WD-001 Website Development & Hosting | Pro | $2,000 | $1,200 | 20 | $100 | Standard, 1-3 pages |
+| `site-custom` | WD-001 Website Development & Hosting | Business | $3,200 | $1,900 | 32 | $100 | Growth, 4-6 pages, integrations |
+| `site-custom` | WD-001 Website Development & Hosting | Enterprise | from $5,000 | n/a (scoped) | scoped | scoped | Custom e-commerce, multi-integration (scoped) |
+
+**Hosting & DNS: Hosting Setup & Migration** (intro line, founding prices apply)
+
+| Id | Offering | Tier | Regular price | Founding price | Effort estimate (hrs, internal) | Implied $/hr (internal check) | Scope |
+|---|---|---|---|---|---|---|---|
+| `host-setup` | IH-001 Hosting Setup & Migration | Value | $400 | $240 | 4 | $100 | Single small or simple site |
+| `host-setup` | IH-001 Hosting Setup & Migration | Pro | $700 | $400 | 7 | $100 | Standard business site + email |
+| `host-setup` | IH-001 Hosting Setup & Migration | Business | $1,100 | $650 | 11 | $100 | Multi-environment + monitoring |
+| `host-setup` | IH-001 Hosting Setup & Migration | Enterprise | from $2,000 | n/a (scoped) | scoped | scoped | Zero-downtime complex migration (scoped) |
+
+**Hosting & DNS: DNS/Domain Architecture Services** (professional line, regular price)
+
+| Id | Offering | Tier | Regular price | Founding price | Effort estimate (hrs, internal) | Implied $/hr (internal check) | Scope |
+|---|---|---|---|---|---|---|---|
+| `dns-plan` | IH-002 DNS/Domain Architecture Services | Value | $150 | n/a | 1.5 | $100 | Technical DNS design and record planning |
+| `dns-plan` | IH-002 DNS/Domain Architecture Services | Pro | $350 | n/a | 3.5 | $100 | Full domain strategy and implementation plan |
+| `dns-plan` | IH-002 DNS/Domain Architecture Services | Business | $550 | n/a | 5.5 | $100 | Complete DNS migration and restructure |
+| `dns-plan` | IH-002 DNS/Domain Architecture Services | Enterprise | from $900 | n/a | scoped | scoped | Multi-zone enterprise DNS redesign (scoped) |
+
+**Hosting & DNS: Linux Server Setup** (professional line, regular price)
+
+| Id | Offering | Tier | Regular price | Founding price | Effort estimate (hrs, internal) | Implied $/hr (internal check) | Scope |
+|---|---|---|---|---|---|---|---|
+| `linux` | IH-004 Linux Server Setup | Value | $350 | n/a | 3.5 | $100 | Basic LAMP/LEMP stack |
+| `linux` | IH-004 Linux Server Setup | Pro | $550 | n/a | 5.5 | $100 | App stack + basic config |
+| `linux` | IH-004 Linux Server Setup | Business | $900 | n/a | 9 | $100 | Full provisioning + app stack |
+| `linux` | IH-004 Linux Server Setup | Enterprise | from $1,800 | n/a | scoped | scoped | Multi-server, HA, custom config (scoped) |
+
+**Code & Automation: Code Review & Automation** (professional line, regular price)
+
+| Id | Offering | Tier | Regular price | Founding price | Effort estimate (hrs, internal) | Implied $/hr (internal check) | Scope |
+|---|---|---|---|---|---|---|---|
+| `code-review` | CA-001 Code Review & Automation | Value | $200 | n/a | 2 | $100 | Up to 2 hrs, single file or module (shell scripts, automation) |
+| `code-review` | CA-001 Code Review & Automation | Pro | $400 | n/a | 4 | $100 | Up to 4 hrs, full module, findings |
+| `code-review` | CA-001 Code Review & Automation | Business | $800 | n/a | 8 | $100 | Extended review + remediation, or scoped script build |
+| `code-review` | CA-001 Code Review & Automation | Enterprise | from $2,000 | n/a | scoped | scoped | Production application build (scoped) |
+
+**Documentation: Process & Documentation** (professional line, regular price)
+
+| Id | Offering | Tier | Regular price | Founding price | Effort estimate (hrs, internal) | Implied $/hr (internal check) | Scope |
+|---|---|---|---|---|---|---|---|
+| `docs` | PD-001 Process & Documentation | Value | $180 | n/a | 2 | $90 | Single doc or diagram |
+| `docs` | PD-001 Process & Documentation | Pro | $450 | n/a | 5 | $90 | Procedure/guide or workflow diagram |
+| `docs` | PD-001 Process & Documentation | Business | $1,100 | n/a | 12 | $92 | Full documentation package (Network Owner's Manual) |
+| `docs` | PD-001 Process & Documentation | Enterprise | from $2,500 | n/a | scoped | scoped | Large-scale project or retainer (scoped) |
+
+**DDI: DDI Infrastructure Audit** (professional line, regular price)
+
+| Id | Offering | Tier | Regular price | Founding price | Effort estimate (hrs, internal) | Implied $/hr (internal check) | Scope |
+|---|---|---|---|---|---|---|---|
+| `ddi-audit` | AD-001 DDI Infrastructure Audit | Value | $250 | n/a | 2 | $125 | Single DNS zone review |
+| `ddi-audit` | AD-001 DDI Infrastructure Audit | Pro | $650 | n/a | 5 | $130 | Multi-zone DNS + DHCP scope audit |
+| `ddi-audit` | AD-001 DDI Infrastructure Audit | Business | $1,250 | n/a | 10 | $125 | Full DDI audit + written report |
+| `ddi-audit` | AD-001 DDI Infrastructure Audit | Enterprise | from $3,000 | n/a | scoped | scoped | Multi-site DDI infrastructure audit (scoped) |
+
+**Unit offerings** (fixed, not tiered)
+
+| Key | Offering | Price |
+|---|---|---|
+| WD-002 | Email Setup | $100/mailbox |
+| WD-003 | Website Add-On Page | $100/page |
+| IH-002T | DNS/Domain Troubleshooting | $150/session |
+
+{/* pricing:end internal-offerings */}
+
+### Security (Secondary - Internal)
+
+| Offering Key | Offering Name | Tier | Price | Scope |
+|---|---|---|---|---|
+| IN-001 | Security Hardening | Value | $250 | Audit: access, device hardening, patch review |
+| IN-001 | Security Hardening | Pro | $400 | Firewall audit + vulnerability scan |
+| IN-001 | Security Hardening | Business | $850 | Full hardening + remediation |
+| IN-001 | Security Hardening | Enterprise | $2,000+ | Enterprise security hardening project |
+
+### On-Site Services (Secondary - Internal)
+
+| Offering Key | Offering Name | Mode | Price | Scope |
+|---|---|---|---|---|
+| ON-001 | PC Troubleshooting | Unit | $150/visit | Single device, on-site |
+| ON-002 | Network Troubleshooting | Unit | $150/visit | Connectivity, DNS, router |
+| ON-003 | ISP Liaison | Unit | $150/engagement | Per engagement |
+| ON-004 | Cable Run | Unit | $85/drop | Cat6/coax up to 50ft, terminated |
+| ON-005 | TV/Display Mount | Unit | $100/visit | Wall/ceiling mount + cable mgmt |
+| ON-006 | Shelf/Storage Install | Unit | $75+/visit | By scope |
+
+### Design & Graphics (Secondary - Internal, Non-Advertised)
+
+| Offering Key | Offering Name | Mode | Price | Scope |
+|---|---|---|---|---|
+| DG-001 | Logo Design | Flat | $200 | 3 concepts, 2 revision rounds |
+| DG-001 | Logo Design (Promotional) | Flat | $150 | 3 concepts, 1 revision round |
+| DG-002 | Business Card Design | Flat | $75 | Both sides, standard template |
+| DG-002 | Business Card Design (Promotional) | Flat | $55 | Both sides, limited revision |
+| DG-003 | Flyer / Single-Page Print Layout | Flat | $65 | Standard size, one concept |
+| DG-004 | Social Media Graphics | Flat | $75 | Set of 5 images |
+| DG-004 | Social Media Graphics (Promotional) | Flat | $55 | Set of 5 images, limited scope |
+| DG-005 | Presentation Design | Flat | $100 | Up to 10 slides |
+| DG-006 | Photo Editing / Retouching | Unit | $20/image | Per image, standard edits |
+| DG-006 | Photo Editing / Retouching (Promotional) | Unit | $15/image | Per image, basic edits |
+| DG-007 | On-Site Photography | Hourly | $60/hr | Local, includes 2 hours editing |
+| DG-007 | On-Site Photography (Promotional) | Hourly | $45/hr | Local, includes 1 hour editing |
+| DG-008 | Custom Illustration / Diagram | Hourly | $50/hr | Concept to final vector |
+| DG-009 | General Graphic Design | Hourly | $65/hr | Any design service not listed |
+
+### Advisory Services (Secondary - Internal)
+
+| Offering Key | Offering Name | Tier | Price | Scope |
+|---|---|---|---|---|
+| AD-002 | Technical Strategy Session | Unit | $250/session | 2-hour deep-dive architecture review |
+| AD-003 | Fractional IT Advisory | Retainer | $950/month | 8 hrs remote advisory per month |
+
+### Product Intermediary (Secondary - Internal)
+
+| Offering Key | Offering Name | Mode | Price | Scope |
+|---|---|---|---|---|
+| PI-001 | Hardware Sourcing | Unit | $50/order | Flat sourcing fee |
+| PI-002 | Cabling Materials | Unit | Cost + 10% | Materials handling fee |
+
+---
+
+## Packages (Complete)
+
+{/* pricing:begin internal-packages */}
+
+INTERNAL CROSS-CHECK ONLY. Prices are fixed per artifact or solution and are never built from, quoted in, or billed by the hour. Effort estimates and these reference rates only test whether a fixed price is realistic. They are not published.
+
+Internal estimating reference (per hour, never published): DDI $125, documentation $90, code and automation $100, DNS, Linux, and hosting care $100, intro lines $100. Founding-client prices: ON, 60% of regular for the first 10 signed engagements or 6 months, whichever comes first (intro-class offerings, Value to Business tiers).
+
+**Websites: Website Package** (intro line, founding prices apply)
+
+| Id | Offering | Tier | Regular price | Founding price | Effort estimate (hrs, internal) | Implied $/hr (internal check) | Scope |
+|---|---|---|---|---|---|---|---|
+| `site-package` | PKG-WEB Website Package | Value | $1,000 | $600 | 10 | $100 | 1 domain, 1 email, 1-page website |
+| `site-package` | PKG-WEB Website Package | Pro | $1,500 | $900 | 15 | $100 | 1 domain, 4 email aliases, 2-page website |
+| `site-package` | PKG-WEB Website Package | Business | $2,200 | $1,300 | 22 | $100 | 1 domain, 10 email aliases, 5-page website |
+| `site-package` | PKG-WEB Website Package | Enterprise | from $4,000 | n/a (scoped) | scoped | scoped | Custom e-commerce or multi-integration site (scoped) |
+
+All tiers include Cloudflare DNS configuration, SSL certificate setup, mobile-friendly design, a technical documentation package, and a recommendation report. Domain registration is billed at registrar cost.
+
+**Tech Review: Tech Package** (intro line, founding prices apply)
+
+| Id | Offering | Tier | Regular price | Founding price | Effort estimate (hrs, internal) | Implied $/hr (internal check) | Scope |
+|---|---|---|---|---|---|---|---|
+| `tech-package` | PKG-TECH Tech Package | Value | $300 | $180 | 3 | $100 | Up to 3 PCs + network + printer |
+| `tech-package` | PKG-TECH Tech Package | Pro | $600 | $360 | 6 | $100 | Up to 10 PCs + full network scan |
+| `tech-package` | PKG-TECH Tech Package | Business | $1,200 | $700 | 12 | $100 | Up to 100 PCs + infrastructure review |
+| `tech-package` | PKG-TECH Tech Package | Enterprise | from $2,500 | n/a (scoped) | scoped | scoped | Enterprise infrastructure audit, multi-site (scoped) |
+
+All tiers include a review of computers, printers, cabling, Wi-Fi, and internet connection, a written assessment report, and a technical documentation package.
+
+{/* pricing:end internal-packages */}
+
+### Aloha Design Package (Secondary - Internal)
+
+Branding kit including logo, business cards, and basic brand guidelines.
+Available on request; not advertised.
+
+| Tier | Includes | Price |
+|---|---|---|
+| Value | Logo (3 concepts, 2 revisions) + business card (one side) | $200 |
+| Pro | Logo (3 concepts, 3 revisions) + business card (both sides) + letterhead | $350 |
+| Business | Logo + business card + letterhead + social media kit (5 graphics) + brand guidelines PDF | $500 |
+| Enterprise | Complete brand system (logo, stationery, social, presentations, photo shoot, style guide) | $1,500+ (scoped) |
+
+All tiers include: final artwork in PNG, JPG, SVG formats; source files
+for Pro tier and above; copyright transfer upon final payment.
+
+---
+
+## Additional Fees (All Areas)
+
+| Fee Type | Amount | Notes |
+|---|---|---|
+| Travel | $1.00/mile RT | Beyond 45 miles from West Valley City |
+| Rush Fee | +25% | Work within 48 hours of booking |
+| Cancellation | $50 | Within 24 hours of scheduled on-site |
+
+---
+
+## Payment Terms (All Areas)
+
+- Deposit: 50% non-refundable on projects over $300 to schedule
+- Balance: Due on completion or within 14 days of invoice
+- Methods: Square (card or ACH invoice) and PayPal; Wise bank transfer for international clients. Cash is accepted but not published. Card processing fees are absorbed in the price.
+- Domain registration and renewal: Direct registrar cost, billed at cost
+- Domain/website/app hosting: Included in Aloha Package pricing;
+  ongoing management billed via Aloha Care Plans
+- Hardware: Client pays vendor cost + shipping directly or via
+  reimbursement
+- Design artwork: Copyright transfer upon final payment; source files
+  provided with Pro tier and above or separate purchase ($150 flat)
+
+---
+
+## Contract Clause Template (All Areas)
+
+**Consultation & Meeting Terms**
+
+**Free Scoping & Review Consultations:**
+Client is entitled to complimentary 90-minute consultations at key
+project stages (Initial Scoping, Design Review, Milestone Checkpoint,
+Final Acceptance). These meetings are intended for alignment, requirement
+clarification, and quality assurance. They do not constitute active
+implementation work.
+
+**Active Work & Strategy:**
+Time spent on active troubleshooting, detailed architecture formulation,
+or strategic planning beyond the scope of the agreed deliverables shall
+be billed according to the selected Service Tier or covered by an
+active Aloha Care Plan.
+
+**Iterative Communication:**
+Multiple scoping consultations are permitted to refine the project scope
+before work begins. Once the Statement of Work (SOW) is signed and the
+deposit received, further refinement meetings fall under the "Free Review"
+category unless they fundamentally alter the agreed scope (change
+order required).
+
+**Care Plan Sessions:**
+If an Aloha Care Plan is active, scheduled advisory sessions are
+considered included in the monthly retainer and do not count against
+the free consultation allowance for new projects. Care Plan requests and reviews are handled within the published support window and are structured for efficient ongoing work rather than initial scoping.
+
+{/* pricing:begin support-window */}
+
+Support window: Tuesday to Thursday, 10am to 2pm Mountain Time. A support day is a Tuesday, Wednesday, or Thursday. Requests received outside the window are answered in the next window. Critical issues (site offline, security incident) are acknowledged by email within 1 business day, Monday to Friday, and fixed in the next support window. A request is one small, well-defined task. Unused requests do not roll over.
+
+{/* pricing:end support-window */}
+
+---
+
+## Version History (Changelog)
+
+| Version | Date | Type | Changes |
+|---|---|---|---|
+| 1.0 | 2026-03-21 | Initial | Initial pricing sheet published |
+| 2.5 | 2026-07-24 | Consolidation | Tiered pricing consolidation, care plans introduced |
+| 3.0 | 2026-08-03 | Expansion | Design & Graphics services added, bundle discount (20%) |
+| 4.0 | 2026-08-03 | Clarification | Updated consultation time to 90 minutes, clarified Care Plan boundaries |
+| 5.0 | 2026-08-03 | Separation | Split into customer-facing and internal reference documents |
+| 6.0 | 2026-10-21 | Restructure | **DDI promoted to primary; public pricing display policy and Help Me Choose mapping added; benchmark verification status added. No price changes.** |
+
+| 7.0 | 2026-10-26 | Pricing model | Rate card, founding prices, hours-based Care Plans (superseded by 7.1) |
+| **7.1** | **2026-10-30** | **Artifact pricing** | **Hourly framing removed: prices are fixed per artifact and hours are an internal cross-check only; Care Plans are service levels with a published support window; founding term is 10 signed engagements or 6 months** |
+
+**Key Changes in v7.1:**
+
+1. Every offering is a fixed-scope solution or artifact. Prices are never built from, quoted in, or billed by the hour. Effort estimates and the reference rates in the generated tables are an internal cross-check that tests whether a fixed price is realistic.
+2. Care Plans are fixed monthly service levels: requests per month, response target, and review cadence, with a support window of Tuesday to Thursday, 10am to 2pm Mountain. Founding prices never apply to Care Plans.
+3. Founding term: the first 10 signed engagements or 6 months, whichever comes first.
+4. Payments: Square and PayPal published, Wise for international bank transfers, Venmo dropped, cash accepted but not published.
+
+**Key Changes in v7.0 (superseded in part by v7.1):** pricing reset, founding prices, Enterprise tiers as "from" prices, payment methods updated.
+
+**Key Changes in v6.0:**
+
+1. DDI (DNS, DHCP, IPAM) moved from Secondary to Primary (advertised). The DDI Infrastructure Audit and the DDI Support Care Plan are now advertised. Five primary service areas, five secondary.
+2. Added the Public Display Policy and Help Me Choose Mapping section: broad public ranges, exact tiers shared after consultation.
+3. Market benchmarks re-verified where possible (Cleveroad, Jim.com); other rows flagged as carried over.
+4. No tier or price values changed from v5.0.
+
+**Key Changes in v5.0:**
+
+1. Created **separate customer-facing pricing sheet** containing only Primary (advertised) service areas: Hosting, Website, Code & Automation, Process & Documentation.
+2. Created **internal reference document** containing ALL services including Secondary (non-advertised) areas: DDI, Security, On-Site, Advisory, Design, Product.
+3. Maintained consistent pricing across both documents.
+4. Added visibility tag `INTERNAL USE ONLY` to internal reference document.
+
+---
+
+*All prices in USD. Subject to change. Documentation included with
+every engagement. Mahalo.*
+
+---
+
+## Market Rate References
+
+Sources cited for tier reference table and care plan pricing calibration. All data from 2026 freelance/consulting market surveys.
+
+**Verification (2026-10-26, graded with the aloha-source-validator skill):** First-party pages graded A: PayPal, Square, and Wise fee schedules (PayPal page updated 2026-10-01), BLS wage data, and named job postings from Aquent and Insight Global. Real posted prices (graded B or C, single vendors): Utah agency minimums, a posted $950 per SOP, a 2014 flat-fee network assessment, and published care-plan price lists. Vendor guides (Cleveroad, Jim.com, Marketing By Magnet and similar) sell the services they describe and are used for direction only. Evidence on Utah is mixed: BLS shows Utah network administrator pay about 9% below national, while Salt Lake City vendor pages show rates at or above national. Not verified or corrected: the "46% of searches are local" statistic is a 2018 Google statement; the "80% increase in direction requests" claim was not found. Diagramming and graphic-design benchmarks found only offshore commodity pricing and are not used for pricing decisions.
+
+### IT Consulting Rates
+
+| Consulting | Rate |
+|---|---|
+| US IT consultants | $100 – $175/hr (enterprise firms up to $850/hr) |  
+| Specialist fields (AI, cybersecurity) | $300 – $500+/hr |  
+| Utah adjustment | none applied (evidence mixed, see verification note) |  
+| Effective local range | $85 – $150/hr |  
+
+Sources:
+
+| Source | Description | URL |  
+|---|-----|-----|  
+| Cleveroad | IT Consulting Rates per Hour By Country and Specialization | https://www.cleveroad.com/blog/it-consulting-rates |  
+| WildNetEdge | IT Consultant Cost 2026 - Hourly Rates & What to Expect | https://www.wildnetedge.com/blogs/it-consultant-cost-guide |  
+| InvoiceBloom | Consulting Rates 2026 - Hourly, Day Rate & Monthly Retainer Benchmarks | https://invoicebloom.io/blog/how-much-to-charge-as-consultant |  
+
+### Website Development (Freelancer)
+
+| Consulting | Rate |
+|---|---|
+| Small business sites | $1,500 – $8,000 freelance |  
+| Per additional page | $200 – $500 |  
+| 61% of small business buyers spent under $10,000 |  
+| Agency quotes (basic small-business site) | start near $6,000; up to $35,000+ |  
+| Agency maintenance retainers | $200 – $500/month |  
+
+Sources:
+
+| Source | Description | URL |  
+|---|-----|-----|  
+| DigitalApplied |  Website Development Cost 2026 - Complete Pricing Data | https://www.digitalapplied.com/blog/website-development-cost-2026-complete-pricing-data |  
+| GruffyGoat |  Small Business Website Costs In 2026 | https://gruffygoat.com/blog/small-business-website-cost |  
+| Levitate |  Average Website Design Cost for Small Businesses in 2026 | https://www.levitate.ai/blog-posts/average-website-design-cost-for-small-businesses-in-2026 |  
+| Jim.com | Small Business Website Cost (verified 2026-10-21) | https://jim.com/blog/small-business-website-cost |  
+
+### Technical Writing
+
+| Consulting | Rate |
+|---|---|
+| Senior freelancers | $50 – $175/hr ($100 – $175 senior tier) |  
+| Per-word | $0.10 – $0.50 general |  
+| | $0.30 – $0.60 engineering |  
+| 10 – 20 page manuals | $1,000 – $4,000 |  
+
+Sources:
+
+| Source | Description | URL |  
+|---|-----|-----|  
+| Forbes | 5 Top-Earning Side Gigs Of 2026 | https://www.forbes.com/sites/bryanrobinson/2026/03/05/5-top-earning-side-gigs-of-2026-that-can-replace-a-second-salary |  
+| ConsultingDemand | Consulting Fees by Industry - What Companies Actually Pay in 2026 | https://consultingdemand.com/blog/consulting-fees-by-industry |  
+
+### Managed IT Services (Monthly Retainers)
+
+| Consulting | Rate |
+|---|---|
+| Basic monitoring | $75 – $125/user/month |  
+| Standard with security | $125 – $200/user/month |  
+| Advanced/regulated | $200 – $300+/user/month |  
+| Flat packages (20-employee firm) | $2,000 – $3,000/month |  
+| After-hours emergency | $125 – $250/hr |  
+
+Sources:
+
+| Source | Description | URL |  
+|---|-----|-----|  
+| ETNTech |  Managed IT Services Pricing - What Businesses Pay in 2026 | https://etntech.com/blog/managed-it-services-pricing |  
+| Valhalla Technology |  How Much Does Managed IT Services Cost for Small Businesses in 2026? | https://valhallatechnology.org/resources/how-much-does-managed-it-services-cost-for-small-businesses-in-2026 |  
+| MyTekRescue | What Does IT Support Cost Per Month for a Small Business in 2026? | https://mytekrescue.com/what-does-managed-it-support-cost-per-month-for-a-small-business-in-2026 |  
+| E-N Computers | How Much Does IT Support Cost in 2026? | https://www.encomputers.com/2024/05/how-much-does-it-support-cost |  
+
+### Website Maintenance
+
+| Consulting | Rate |
+|---|---|
+| Basic updates, backups, security patches | $50 – $150/month |  
+
+Sources:
+
+| Source | Description | URL |  
+|---|-----|-----|  
+| DigitalApplied | Website Development Cost 2026 - Complete Pricing Data | https://www.digitalapplied.com/blog/website-development-cost-2026-complete-pricing-data |  
+| Levitate | Average Website Design Cost for Small Businesses in 2026 | https://www.levitate.ai/blog-posts/average-website-design-cost-for-small-businesses-in-2026 |  
+
+### Domain Registration
+
+| Consulting | Rate |
+|---|---|
+| Range | $11.99 – $20/year |  
+| | No public pricing data for standalone managed DNS monthly retainers |  
+
+Sources:
+
+| Source | Description | URL |  
+|---|-----|-----|  
+| Forbes Advisor | 10 Best Domain Registrars of 2026 | https://www.forbes.com/advisor/business/software/best-domain-registrar |  
+| Yahoo Finance | BlueCat announcement | https://finance.yahoo.com/news/bluecat-announces-capabilities-help-organizations-143000032.html |  

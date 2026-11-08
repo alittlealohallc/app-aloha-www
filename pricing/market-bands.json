@@ -1,0 +1,161 @@
+{
+ "website": [
+  {
+   "label": "US freelance small-business site",
+   "lo": 1500,
+   "hi": 8000,
+   "unit": "project",
+   "src": [
+    "jim"
+   ]
+  },
+  {
+   "label": "Salt Lake City freelance site (3-10 pages)",
+   "lo": 1800,
+   "hi": 5500,
+   "unit": "project",
+   "src": [
+    "magnet"
+   ]
+  },
+  {
+   "label": "Utah agency minimums (posted)",
+   "lo": 1000,
+   "hi": 10000,
+   "unit": "project",
+   "src": [
+    "semrush"
+   ]
+  },
+  {
+   "label": "Agency quotes, basic site",
+   "lo": 4000,
+   "hi": 6000,
+   "unit": "project",
+   "src": [
+    "magnet",
+    "jim"
+   ]
+  }
+ ],
+ "hosting": [
+  {
+   "label": "US IT consultants",
+   "lo": 100,
+   "hi": 175,
+   "unit": "hr",
+   "src": [
+    "cleveroad"
+   ]
+  },
+  {
+   "label": "Posted flat fee, network assessment up to 50 devices (2014)",
+   "lo": 2400,
+   "hi": 2400,
+   "unit": "project",
+   "src": [
+    "pinnacle"
+   ]
+  }
+ ],
+ "code": [
+  {
+   "label": "US consultants",
+   "lo": 100,
+   "hi": 175,
+   "unit": "hr",
+   "src": [
+    "cleveroad"
+   ]
+  },
+  {
+   "label": "US posted pay, bash scripting (typical)",
+   "lo": 50,
+   "hi": 68,
+   "unit": "hr",
+   "src": [
+    "ziprecruiter"
+   ]
+  }
+ ],
+ "process": [
+  {
+   "label": "US freelance technical writers",
+   "lo": 55,
+   "hi": 130,
+   "unit": "hr",
+   "src": [
+    "stealth"
+   ]
+  },
+  {
+   "label": "Technical documents per word",
+   "lo": 0.6,
+   "hi": 2.0,
+   "unit": "word",
+   "src": [
+    "bestwriting"
+   ]
+  },
+  {
+   "label": "US firm posted price per SOP",
+   "lo": 950,
+   "hi": 950,
+   "unit": "project",
+   "src": [
+    "greatlakes"
+   ]
+  }
+ ],
+ "ddi": [
+  {
+   "label": "US DDI/Infoblox contract pay (postings)",
+   "lo": 57,
+   "hi": 125,
+   "unit": "hr",
+   "src": [
+    "aquent",
+    "insightglobal"
+   ]
+  },
+  {
+   "label": "Upwork network designers (US)",
+   "lo": 60,
+   "hi": 115,
+   "unit": "hr",
+   "src": [
+    "upwork-net"
+   ]
+  },
+  {
+   "label": "US IT consultants",
+   "lo": 100,
+   "hi": 175,
+   "unit": "hr",
+   "src": [
+    "cleveroad"
+   ]
+  }
+ ],
+ "care": [
+  {
+   "label": "Posted website care plans",
+   "lo": 57,
+   "hi": 359,
+   "unit": "month",
+   "src": [
+    "axonbuild",
+    "wbcom"
+   ]
+  },
+  {
+   "label": "Agency retainers",
+   "lo": 200,
+   "hi": 500,
+   "unit": "month",
+   "src": [
+    "jim"
+   ]
+  }
+ ]
+}

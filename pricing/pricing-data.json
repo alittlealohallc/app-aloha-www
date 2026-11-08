@@ -1,0 +1,624 @@
+{
+ "meta": {
+  "version": "7.1",
+  "updated": "2026-10-30",
+  "currency": "USD",
+  "tiers": [
+   "Value",
+   "Pro",
+   "Business",
+   "Enterprise"
+  ],
+  "roundRule": "under $400 round to nearest $10, otherwise nearest $50"
+ },
+ "founding": {
+  "active": true,
+  "clients": 10,
+  "months": 6,
+  "factor": 0.6,
+  "appliesTo": "intro-class offerings, Value to Business tiers; recurring Care Plans are never discounted"
+ },
+ "careOnSiteMultiplier": 2,
+ "units": [
+  {
+   "key": "WD-002",
+   "label": "Email Setup",
+   "price": 100,
+   "per": "mailbox"
+  },
+  {
+   "key": "WD-003",
+   "label": "Website Add-On Page",
+   "price": 100,
+   "per": "page"
+  },
+  {
+   "key": "IH-002T",
+   "label": "DNS/Domain Troubleshooting",
+   "price": 150,
+   "per": "session"
+  }
+ ],
+ "categories": [
+  {
+   "id": "websites",
+   "label": "Websites",
+   "form": "Website Development",
+   "offerings": [
+    {
+     "id": "site-package",
+     "key": "PKG-WEB",
+     "label": "Website Package",
+     "line": "website",
+     "rateKey": "intro",
+     "regular": [
+      1000,
+      1500,
+      2200,
+      4000
+     ],
+     "scopes": [
+      "1 domain, 1 email, 1-page website",
+      "1 domain, 4 email aliases, 2-page website",
+      "1 domain, 10 email aliases, 5-page website",
+      "Custom e-commerce or multi-integration site (scoped)"
+     ],
+     "kind": "pkg",
+     "unit": "",
+     "includes": "All tiers include Cloudflare DNS configuration, SSL certificate setup, mobile-friendly design, a technical documentation package, and a recommendation report. Domain registration is billed at registrar cost.",
+     "class": "intro",
+     "effort": [
+      10,
+      15,
+      22
+     ]
+    },
+    {
+     "id": "site-custom",
+     "key": "WD-001",
+     "label": "Website Development & Hosting",
+     "line": "website",
+     "rateKey": "intro",
+     "regular": [
+      1200,
+      2000,
+      3200,
+      5000
+     ],
+     "scopes": [
+      "Starter, 1 page, 1-3 sections",
+      "Standard, 1-3 pages",
+      "Growth, 4-6 pages, integrations",
+      "Custom e-commerce, multi-integration (scoped)"
+     ],
+     "kind": "",
+     "unit": "",
+     "includes": "",
+     "class": "intro",
+     "effort": [
+      12,
+      20,
+      32
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hosting",
+   "label": "Hosting & DNS",
+   "form": "Internet Hosting",
+   "offerings": [
+    {
+     "id": "host-setup",
+     "key": "IH-001",
+     "label": "Hosting Setup & Migration",
+     "line": "hosting",
+     "rateKey": "intro",
+     "regular": [
+      400,
+      700,
+      1100,
+      2000
+     ],
+     "scopes": [
+      "Single small or simple site",
+      "Standard business site + email",
+      "Multi-environment + monitoring",
+      "Zero-downtime complex migration (scoped)"
+     ],
+     "kind": "",
+     "unit": "",
+     "includes": "",
+     "class": "intro",
+     "effort": [
+      4,
+      7,
+      11
+     ]
+    },
+    {
+     "id": "dns-plan",
+     "key": "IH-002",
+     "label": "DNS/Domain Architecture Services",
+     "line": "hosting",
+     "rateKey": "infra",
+     "regular": [
+      150,
+      350,
+      550,
+      900
+     ],
+     "scopes": [
+      "Technical DNS design and record planning",
+      "Full domain strategy and implementation plan",
+      "Complete DNS migration and restructure",
+      "Multi-zone enterprise DNS redesign (scoped)"
+     ],
+     "kind": "",
+     "unit": "",
+     "includes": "",
+     "class": "professional",
+     "effort": [
+      1.5,
+      3.5,
+      5.5
+     ]
+    },
+    {
+     "id": "linux",
+     "key": "IH-004",
+     "label": "Linux Server Setup",
+     "line": "hosting",
+     "rateKey": "infra",
+     "regular": [
+      350,
+      550,
+      900,
+      1800
+     ],
+     "scopes": [
+      "Basic LAMP/LEMP stack",
+      "App stack + basic config",
+      "Full provisioning + app stack",
+      "Multi-server, HA, custom config (scoped)"
+     ],
+     "kind": "",
+     "unit": "",
+     "includes": "",
+     "class": "professional",
+     "effort": [
+      3.5,
+      5.5,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "code",
+   "label": "Code & Automation",
+   "form": "Code and Automation",
+   "offerings": [
+    {
+     "id": "code-review",
+     "key": "CA-001",
+     "label": "Code Review & Automation",
+     "line": "code",
+     "rateKey": "code",
+     "regular": [
+      200,
+      400,
+      800,
+      2000
+     ],
+     "scopes": [
+      "Up to 2 hrs, single file or module (shell scripts, automation)",
+      "Up to 4 hrs, full module, findings",
+      "Extended review + remediation, or scoped script build",
+      "Production application build (scoped)"
+     ],
+     "kind": "",
+     "unit": "",
+     "includes": "",
+     "class": "professional",
+     "effort": [
+      2,
+      4,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "docs",
+   "label": "Documentation",
+   "form": "Process and Documentation",
+   "offerings": [
+    {
+     "id": "docs",
+     "key": "PD-001",
+     "label": "Process & Documentation",
+     "line": "process",
+     "rateKey": "docs",
+     "regular": [
+      180,
+      450,
+      1100,
+      2500
+     ],
+     "scopes": [
+      "Single doc or diagram",
+      "Procedure/guide or workflow diagram",
+      "Full documentation package (Network Owner's Manual)",
+      "Large-scale project or retainer (scoped)"
+     ],
+     "kind": "",
+     "unit": "",
+     "includes": "",
+     "class": "professional",
+     "effort": [
+      2,
+      5,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ddi",
+   "label": "DDI",
+   "form": "DDI (DNS, DHCP, IPAM)",
+   "offerings": [
+    {
+     "id": "ddi-audit",
+     "key": "AD-001",
+     "label": "DDI Infrastructure Audit",
+     "line": "ddi",
+     "rateKey": "ddi",
+     "regular": [
+      250,
+      650,
+      1250,
+      3000
+     ],
+     "scopes": [
+      "Single DNS zone review",
+      "Multi-zone DNS + DHCP scope audit",
+      "Full DDI audit + written report",
+      "Multi-site DDI infrastructure audit (scoped)"
+     ],
+     "kind": "",
+     "unit": "",
+     "includes": "",
+     "class": "professional",
+     "effort": [
+      2,
+      5,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Tech Review",
+   "form": "Tech Package",
+   "offerings": [
+    {
+     "id": "tech-package",
+     "key": "PKG-TECH",
+     "label": "Tech Package",
+     "line": "hosting",
+     "rateKey": "intro",
+     "regular": [
+      300,
+      600,
+      1200,
+      2500
+     ],
+     "scopes": [
+      "Up to 3 PCs + network + printer",
+      "Up to 10 PCs + full network scan",
+      "Up to 100 PCs + infrastructure review",
+      "Enterprise infrastructure audit, multi-site (scoped)"
+     ],
+     "kind": "pkg",
+     "unit": "",
+     "includes": "All tiers include a review of computers, printers, cabling, Wi-Fi, and internet connection, a written assessment report, and a technical documentation package.",
+     "class": "intro",
+     "effort": [
+      3,
+      6,
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "id": "care",
+   "label": "Care Plans",
+   "form": "Care Plan",
+   "unit": "month",
+   "offerings": [
+    {
+     "id": "care-hosting",
+     "key": "CP-HOST",
+     "label": "Hosting Care Plan",
+     "line": "hosting",
+     "rateKey": "infra",
+     "regular": [
+      100,
+      200,
+      400,
+      800
+     ],
+     "scopes": [
+      "2 requests a month; response within 2 support days; none",
+      "4 requests a month; response within 1 support day; quarterly 30-minute review",
+      "8 requests a month; response same support day for requests before noon; monthly 30-minute review",
+      "16 requests a month; response same support day, priority; monthly review, planned maintenance windows, critical-issue acknowledgement within 1 business day"
+     ],
+     "kind": "",
+     "unit": "month",
+     "includes": "Uptime monitoring, backup verification, and hosting or DNS changes.",
+     "class": "professional",
+     "effort": [
+      1.5,
+      2.75,
+      5.0,
+      9.5
+     ],
+     "service": [
+      {
+       "requests": 2,
+       "response": "within 2 support days",
+       "review": "none"
+      },
+      {
+       "requests": 4,
+       "response": "within 1 support day",
+       "review": "quarterly 30-minute review"
+      },
+      {
+       "requests": 8,
+       "response": "same support day for requests before noon",
+       "review": "monthly 30-minute review"
+      },
+      {
+       "requests": 16,
+       "response": "same support day, priority",
+       "review": "monthly review, planned maintenance windows, critical-issue acknowledgement within 1 business day"
+      }
+     ]
+    },
+    {
+     "id": "care-website",
+     "key": "CP-WEB",
+     "label": "Website Care Plan",
+     "line": "website",
+     "rateKey": "infra",
+     "regular": [
+      100,
+      200,
+      400,
+      800
+     ],
+     "scopes": [
+      "2 requests a month; response within 2 support days; none",
+      "4 requests a month; response within 1 support day; quarterly 30-minute review",
+      "8 requests a month; response same support day for requests before noon; monthly 30-minute review",
+      "16 requests a month; response same support day, priority; monthly review, planned maintenance windows, critical-issue acknowledgement within 1 business day"
+     ],
+     "kind": "",
+     "unit": "month",
+     "includes": "Uptime monitoring, backups, software updates and security patches, and content changes.",
+     "class": "professional",
+     "effort": [
+      1.5,
+      2.75,
+      5.0,
+      9.5
+     ],
+     "service": [
+      {
+       "requests": 2,
+       "response": "within 2 support days",
+       "review": "none"
+      },
+      {
+       "requests": 4,
+       "response": "within 1 support day",
+       "review": "quarterly 30-minute review"
+      },
+      {
+       "requests": 8,
+       "response": "same support day for requests before noon",
+       "review": "monthly 30-minute review"
+      },
+      {
+       "requests": 16,
+       "response": "same support day, priority",
+       "review": "monthly review, planned maintenance windows, critical-issue acknowledgement within 1 business day"
+      }
+     ]
+    },
+    {
+     "id": "care-writing",
+     "key": "CP-DOC",
+     "label": "Technical Writing Care Plan",
+     "line": "process",
+     "rateKey": "docs",
+     "regular": [
+      100,
+      200,
+      400,
+      800
+     ],
+     "scopes": [
+      "2 requests a month; response within 2 support days; none",
+      "4 requests a month; response within 1 support day; quarterly 30-minute review",
+      "8 requests a month; response same support day for requests before noon; monthly 30-minute review",
+      "16 requests a month; response same support day, priority; monthly review, planned maintenance windows, critical-issue acknowledgement within 1 business day"
+     ],
+     "kind": "",
+     "unit": "month",
+     "includes": "A periodic review of your documents for stale content, plus document and diagram updates.",
+     "class": "professional",
+     "effort": [
+      1.5,
+      2.75,
+      5.0,
+      9.5
+     ],
+     "service": [
+      {
+       "requests": 2,
+       "response": "within 2 support days",
+       "review": "none"
+      },
+      {
+       "requests": 4,
+       "response": "within 1 support day",
+       "review": "quarterly 30-minute review"
+      },
+      {
+       "requests": 8,
+       "response": "same support day for requests before noon",
+       "review": "monthly 30-minute review"
+      },
+      {
+       "requests": 16,
+       "response": "same support day, priority",
+       "review": "monthly review, planned maintenance windows, critical-issue acknowledgement within 1 business day"
+      }
+     ]
+    },
+    {
+     "id": "care-code",
+     "key": "CP-CODE",
+     "label": "Code & Automation Care Plan",
+     "line": "code",
+     "rateKey": "code",
+     "regular": [
+      100,
+      200,
+      400,
+      800
+     ],
+     "scopes": [
+      "2 requests a month; response within 2 support days; none",
+      "4 requests a month; response within 1 support day; quarterly 30-minute review",
+      "8 requests a month; response same support day for requests before noon; monthly 30-minute review",
+      "16 requests a month; response same support day, priority; monthly review, planned maintenance windows, critical-issue acknowledgement within 1 business day"
+     ],
+     "kind": "",
+     "unit": "month",
+     "includes": "Dependency and security-update checks, plus reviews, fixes, and script updates.",
+     "class": "professional",
+     "effort": [
+      1.5,
+      2.75,
+      5.0,
+      9.5
+     ],
+     "service": [
+      {
+       "requests": 2,
+       "response": "within 2 support days",
+       "review": "none"
+      },
+      {
+       "requests": 4,
+       "response": "within 1 support day",
+       "review": "quarterly 30-minute review"
+      },
+      {
+       "requests": 8,
+       "response": "same support day for requests before noon",
+       "review": "monthly 30-minute review"
+      },
+      {
+       "requests": 16,
+       "response": "same support day, priority",
+       "review": "monthly review, planned maintenance windows, critical-issue acknowledgement within 1 business day"
+      }
+     ]
+    },
+    {
+     "id": "care-ddi",
+     "key": "CP-DDI",
+     "label": "DDI Support Care Plan",
+     "line": "ddi",
+     "rateKey": "ddi",
+     "regular": [
+      100,
+      200,
+      400,
+      800
+     ],
+     "scopes": [
+      "2 requests a month; response within 2 support days; none",
+      "4 requests a month; response within 1 support day; quarterly 30-minute review",
+      "8 requests a month; response same support day for requests before noon; monthly 30-minute review",
+      "16 requests a month; response same support day, priority; monthly review, planned maintenance windows, critical-issue acknowledgement within 1 business day"
+     ],
+     "kind": "",
+     "unit": "month",
+     "includes": "DNS and DHCP health checks and record or scope changes.",
+     "class": "professional",
+     "effort": [
+      1.5,
+      2.75,
+      5.0,
+      9.5
+     ],
+     "service": [
+      {
+       "requests": 2,
+       "response": "within 2 support days",
+       "review": "none"
+      },
+      {
+       "requests": 4,
+       "response": "within 1 support day",
+       "review": "quarterly 30-minute review"
+      },
+      {
+       "requests": 8,
+       "response": "same support day for requests before noon",
+       "review": "monthly 30-minute review"
+      },
+      {
+       "requests": 16,
+       "response": "same support day, priority",
+       "review": "monthly review, planned maintenance windows, critical-issue acknowledgement within 1 business day"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "estimating": {
+  "ddi": 125,
+  "docs": 90,
+  "code": 100,
+  "infra": 100,
+  "intro": 100
+ },
+ "estimatingNotes": {
+  "ddi": "DDI specialist: lower-middle of the US consultant band",
+  "docs": "Technical writing: US freelance $55-$130/hr",
+  "code": "Code and automation: low end of the US consultant band ($100)",
+  "infra": "DNS, Linux, hosting care: low end of the US consultant band ($100)",
+  "intro": "Regular rate for intro lines; founding clients pay the founding factor"
+ },
+ "estimatingNote": "INTERNAL CROSS-CHECK ONLY. Prices are fixed per artifact or solution and are never built from, quoted in, or billed by the hour. Effort estimates and these reference rates only test whether a fixed price is realistic. They are not published.",
+ "careRollover": false,
+ "careRequestDefinition": "A request is one small, well-defined task. Unused requests do not roll over.",
+ "support": {
+  "window": "Tuesday to Thursday, 10am to 2pm Mountain Time",
+  "supportDays": "Tuesday, Wednesday, and Thursday",
+  "definition": "A support day is a Tuesday, Wednesday, or Thursday. Requests received outside the window are answered in the next window.",
+  "critical": "Critical issues (site offline, security incident) are acknowledged by email within 1 business day, Monday to Friday, and fixed in the next support window."
+ }
+}

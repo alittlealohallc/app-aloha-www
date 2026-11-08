@@ -1,0 +1,204 @@
+---
+title: "Pricing Strategy Plan"
+description: "Evidence-backed pricing model, payments, and experiment method for A Little Aloha LLC"
+version: "1.1"
+updated: "2026-10-30"
+owner: "Kent Schaeffer"
+---
+
+# Pricing Strategy Plan
+
+A Little Aloha LLC | Version 1.1 | 2026-10-30 | All prices USD
+
+Source files: `pricing/pricing-data.json` (prices), `pricing/worksheets/` (one worksheet per price edit), `pricing/sources.json` (sources and validator grades). Change prices only with `node scripts/pricing.mjs`; it updates the website, both pricing sheets, the business and marketing plans, and the skill together.
+
+## 1. Decisions (revised 2026-10-30)
+
+1. **Audience: national.** Prices are for US clients, remote first. Utah and international figures are reference only.
+2. **Every offering is a fixed-scope solution or artifact.** Prices are never built from, quoted in, or billed by the hour. Effort estimates are an internal cross-check only and are never published.
+3. **Professional lines** (DDI, documentation, code and automation, DNS plan, Linux server) are always at the regular price. **Intro lines** (websites, hosting setup and migration, Tech Package) use a founding price for the first 10 signed engagements or 6 months, whichever comes first, with the regular price shown beside it. Care Plans are never discounted.
+4. **Care Plans are fixed monthly service levels** with a published support window of Tuesday to Thursday, 10am to 2pm Mountain.
+5. **Experiment openly.** Every price edit gets a worksheet and a review after 10 quotes or 30 days.
+6. **Payments:** Square and PayPal published, Wise for international clients, Venmo dropped, cash accepted but not published, card fees absorbed in the price.
+7. **Copy:** no technology names for the lock-in claim ("minimal vendor lock-in"); conference proposals stay off the site and marketing.
+
+## 2. Why artifact pricing, and what hours are still for
+
+**The question.** Is fixed pricing per solution better than hourly pricing? The evidence does not prove it. What it shows is that project pricing is now the majority model among consultants: 55% primarily charge by project and 30% primarily hourly in a 2026 survey [28]; in a survey of about 1,000 consultants, 30% were project-based, 29% hourly, and 15% value-based [27]. A freelance benchmark reports a higher median income for value-based pricers ($96,000 versus $58,000), but its own summary warns that causation can run the other way, since experienced people adopt value pricing [29]. All three are self-reported surveys from vendors (grades C, C, C), so treat them as direction, not proof.
+
+**Why it is still the right model for you.**
+1. It matches your philosophy and how you sell: the client buys a finished solution or document they keep, not a block of time.
+2. Hourly billing punishes speed and experience, which are your strongest assets after 25 years.
+3. A fixed price before work starts supports your "no surprises" promise.
+4. The cost is scope risk. It is managed with a written scope, a clear list of what is included, and change orders for anything outside it.
+
+**Where hours still appear: internally only.** For each tier the internal sheet records an effort estimate and an implied $/hr. This is a cross-check, not a pricing method. My own guardrails (not research): if the implied rate falls far below about $60 an hour on honest effort, shrink the scope or raise the price; if it sits far above about $150, check that the scope is not over-delivering. Open-ended work is already sold as fixed units (per session or per visit), not hourly. The unadvertised Fractional IT Advisory retainer ($950 a month for 8 remote hours) is hours-based and should be restated as a service level before it is sold.
+
+**Internal estimating reference (never published).**
+
+| Line | Class | Internal reference | Evidence behind it |
+|---|---|---|---|
+| DDI audits | Professional | about $125/hr | US DDI contract pay $57–$125/hr [6][7]; Upwork network designers $60–$115 [8]; US consultants $100–$175 [9] |
+| Code and automation | Professional | about $100/hr | Low end of the consultant band [9]; pure scripting posts lower, $49–$68/hr typical US pay [10] |
+| Documentation | Professional | about $90/hr | US freelance technical writers $55–$130/hr [14]; technical documents $0.60–$2.00 per word [13] |
+| DNS plan, Linux server | Professional | about $100/hr | Low end of the consultant band [9] |
+| Websites, hosting setup, Tech Package | Intro | about $100/hr regular, 60% founding | Narrower scope than an agency (static, handed over); founding price while a client base is built |
+
+Founding prices apply to Value, Pro, and Business tiers of intro lines. Enterprise tiers are "from" prices that are scoped and quoted. Rounding: under $400 to the nearest $10, otherwise the nearest $50.
+
+### Capacity rule for website work
+
+You do not yet have a billable-hours history, so the income floor is set by a capacity limit instead: **website development and website maintenance are capped at 10 hours a week** (about 43 hours a month). Using the internal estimating reference of about $100 per effort hour, that capacity supports roughly $4,300 a month of website work at regular prices, or about $2,600 at founding prices (60%). The professional lines (DDI, documentation, automation, DNS, Linux, Care Plans) carry the rest of the $5,200 monthly target in the business plan. Revisit the cap after the first 10 signed engagements, when real effort replaces these estimates.
+
+### Current prices (generated)
+
+{/* pricing:begin plan-offerings */}
+
+| Offering | Value | Pro | Business | Enterprise |
+|---|---|---|---|---|
+| Website Package | $600 (reg $1,000) | $900 (reg $1,500) | $1,300 (reg $2,200) | from $4,000 |
+| Website Development & Hosting | $700 (reg $1,200) | $1,200 (reg $2,000) | $1,900 (reg $3,200) | from $5,000 |
+| Hosting Setup & Migration | $240 (reg $400) | $400 (reg $700) | $650 (reg $1,100) | from $2,000 |
+| DNS/Domain Architecture Services | $150 | $350 | $550 | from $900 |
+| Linux Server Setup | $350 | $550 | $900 | from $1,800 |
+| Code Review & Automation | $200 | $400 | $800 | from $2,000 |
+| Process & Documentation | $180 | $450 | $1,100 | from $2,500 |
+| DDI Infrastructure Audit | $250 | $650 | $1,250 | from $3,000 |
+| Tech Package | $180 (reg $300) | $360 (reg $600) | $700 (reg $1,200) | from $2,500 |
+
+Founding rates: ON (60% of regular for the first 10 signed engagements or 6 months). Internal reference only; the public site shows ranges.
+
+{/* pricing:end plan-offerings */}
+
+Hours behind each tier are assumptions recorded in `pricing-data.json` and shown in the internal pricing sheet (implied $/hr column). Correct them as real jobs teach you how long work takes.
+
+## 3. Evidence by line
+
+**Websites (Utah posted prices).** Agency "starting from" minimums run $1,000 to $10,000 [3]; Utah vendor packages run $1,800 to $32,000 plus $199–$899 a month [24]; Salt Lake City freelance sites $1,800–$5,500 and agencies $4,000–$12,000 [2]; a one-page site from $1,300 [4]; freelance small-business sites $1,500–$8,000 [1]. Regular Website Package: $1,000 / $1,500 / $2,200 (Value, Pro, Business), which lands at the floor of posted prices. Founding $600 / $900 / $1,300 is below it for a limited time. No tier reaches the agency floor of about $4,000.
+
+**Hosting and technical reviews.** The one posted flat-fee network assessment found was $2,400 for up to 50 devices, from a 2014 brief [5]. Regular Tech Package Business is $1,200 for up to 100 PCs, about half of that dated example. Treat it as direction, not proof.
+
+**DDI.** See the internal reference table in section 2. Contract pay is employee or 1099 pay, so it understates consultant billing. Outlier postings reach $150–$254/hr for senior DNS and infrastructure roles [10].
+
+**Code and automation (shell, Unix/Linux).** US posted pay for bash scripting averages about $58/hr [10]; Upwork fixed-price bash and Linux jobs run $30–$750 for small jobs [25]; German freelance day rates average about EUR 709–773 [11]. This is a commodity market with wide spread. Simple one-off scripts belong on the Value tier; higher tiers are for work that depends on infrastructure judgment.
+
+**Documentation and process.** One US firm posts $950 per SOP [12]; global gig prices run $15–$50 [26]. Regular Documentation: $180 / $450 / $1,100. The gig prices are not comparable (no IT context, offshore sellers).
+
+**Diagramming (network, system, process).** Only offshore commodity pricing was found ($20–$30/hr, gigs near $50). Per the decision rule, no diagramming benchmark is used. Diagrams are priced inside documentation hours.
+
+**Care Plans.** Published care plans run $57–$359/month [15][16]; a UK benchmark of 18 price lists puts the median entry plan at about GBP 50 and one-hour plans at GBP 49–170, median GBP 95 [17].
+
+**Utah versus national.** Evidence is mixed. BLS data shows Utah network administrators earning about 9% below national ([18]), while Salt Lake City vendor pages show salaries and rates at or above national [19][2]. Because the audience is national, no Utah discount is applied.
+
+**Underpricing.** Practitioners consistently say very low prices attract worse clients and signal weak quality [20]. This is expert opinion, not a controlled study, so the plan uses it as a guardrail and tests it with the experiment tracker.
+
+## 4. Payments
+
+Verified fees (first-party pages, graded A):
+
+| Method | Fee | Use |
+|---|---|---|
+| Square, in person | 2.6% + 15¢ [22] | In-person card and contract flow |
+| Square, online card or invoice | 3.3% + 30¢ (since Jan 13, 2026) [22] | Online and invoice payments |
+| Square, ACH via invoice | 1%, $1 minimum [22] | Preferred for larger invoices |
+| PayPal, invoice standard card | 2.99% + $0.49 [21] | Published method |
+| PayPal Checkout, Venmo, Guest | 3.49% + $0.49 [21] | Clients who prefer PayPal |
+| PayPal, Pay by Bank (ACH) | 1%, capped at $10 [21] | Larger invoices |
+| PayPal, international | +1.5%, plus 3–4% currency spread [21] | Avoid for international clients |
+| Wise, receiving USD ACH | Free [23] | International clients paying by bank transfer |
+| Wise, USD wire or SWIFT | $6.11 per payment [23] | If a client must wire |
+
+Worked example, $1,000 invoice: Square card $33.30, Square ACH $10.00, PayPal card $30.39, PayPal Checkout $35.39, Wise ACH $0. On a $4,000 project the Square card fee is $132.30 and ACH is $40.
+
+**Policy.** Absorb card fees in the price (3% is small next to the price steps in this plan), offer ACH for invoices over about $1,000, add no surcharge, and point international clients to Wise. Cash is accepted and recorded but not published. Venmo is dropped.
+
+**Claims checked from the Lumo research file.** Verified: PayPal in-person 2.29% + 9¢, PayPal online 2.99% + 49¢ (standard card), PayPal international 1.5% plus FX spread (the "8–9% total" figure is the worst case), Wise free local receiving, Square ACH 1%. **Not verified:** Square international +1.5%, Square ACH waived with Square Checking, Wise "fees from 0.23%" (third parties show about 0.41–0.59% on major routes). Verify these on the live pages before relying on them. The Lumo file's recommendation to treat Salt Lake City IT billing as $207–$351/hr came from a calculator site and is not used.
+
+## 5. Care Plans as service levels
+
+**What changed and why.** The earlier ladders were priced per change, which implied low effective pay ($50 for 10 hosting changes is $20–$30 an hour at 10–15 minutes a change; $400 for 100 changes is $16–$24). Published plans cluster around $57–$359 for monitoring, updates, and a small amount of human support [15][16]. A UK benchmark of 18 price lists puts the median entry plan at about GBP 50 and one-hour plans at GBP 49–170 [17]. Care Plans are now sold as service levels, not hours:
+
+{/* pricing:begin care-summary */}
+
+| Tier | Price per month | Requests per month | Response | Review |
+|---|---|---|---|---|
+| Value | $100 | 2 | within 2 support days | none |
+| Pro | $200 | 4 | within 1 support day | quarterly 30-minute review |
+| Business | $400 | 8 | same support day for requests before noon | monthly 30-minute review |
+| Enterprise | $800 | 16 | same support day, priority | monthly review, planned maintenance windows, critical-issue acknowledgement within 1 business day |
+
+Five primary Care Plans (Hosting, Website, Technical Writing, Code & Automation, DDI Support). A request is one small, well-defined task. Unused requests do not roll over. Support window: Tuesday to Thursday, 10am to 2pm Mountain Time. A support day is a Tuesday, Wednesday, or Thursday. Requests received outside the window are answered in the next window. Critical issues (site offline, security incident) are acknowledged by email within 1 business day, Monday to Friday, and fixed in the next support window. Never discounted for founding clients.
+
+{/* pricing:end care-summary */}
+
+**Industry norm for support hours and response.** Published care-plan terms use a business-hours window, typically 9am to 5pm Monday to Friday local time (about 40 hours a week) [30][31]. Response targets by plan level cluster as follows: entry plans reply within 1 to 2 business days, mid plans the same business day, top plans within about 4 business hours [31][32][33][34][35]. Emergency response outside the window is usually a separate add-on, not part of the base plan. Examples: a US firm posts Monday to Friday 9 to 5 Eastern, non-emergency replies in 1 business day, emergencies in 4 business hours [30]; a UK firm posts 2 business days, 1 business day, and 4 business hours by severity [31].
+
+**Is Tuesday to Thursday, 10am to 2pm Mountain acceptable?** It is 12 hours a week, about 30% of the norm window. That is acceptable for a part-time practice if it is stated up front and priced to match, because the plans here start at $100 a month and promise a clear window rather than emergency coverage. Three things keep it honest:
+1. **Measure response in support days, not business days.** A support day is a Tuesday, Wednesday, or Thursday. A request sent Thursday afternoon waits until Tuesday, which is 5 calendar days against a norm of 1 to 2 business days, so say so in the proposal and on the plan.
+2. **Give critical issues a separate path.** Site offline or a security incident is acknowledged by email within 1 business day, Monday to Friday, and fixed in the next window. Automated uptime alerts make that possible without being at a desk.
+3. **Do not market Care Plans as emergency support.** Decide whether to sell an emergency call-out outside the window as a flat per-incident add-on (open item; not priced yet).
+
+**Capacity sanity check (internal).** Website development and maintenance are capped at 10 hours a week (about 43 hours a month). Using the internal effort estimates (Value 1.5, Pro 2.75, Business 5, Enterprise 9.5 hours a month), 6 Value, 4 Pro, and 2 Business plans use about 30 hours, leaving about 13 hours for project work. Recheck once real plans exist.
+
+Rules: unused requests do not roll over; on-site is 2x; combine 3 or more plans for 20% off; founding prices never apply. The four secondary Care Plans (Security, Tech Maintenance, Technical Advisory, Design) keep the earlier ladder until reviewed.
+
+## 6. Source grades
+
+All sources below were graded with the aloha-source-validator skill (general category). Grades measure source reliability, not whether the numbers are comparable to your work. Vendor guides sell what they describe, so they are used for direction only; first-party fee pages and named postings anchor the decisions.
+
+1. Jim.com, Small Business Website Cost, validator grade C. https://jim.com/blog/small-business-website-cost
+2. Marketing By Magnet, Web Designer Cost Salt Lake City, validator grade C. https://marketingbymagnet.com/web-designer-cost-salt-lake-city
+3. Semrush Agency Partners, Utah web design, validator grade C. https://agencies.semrush.com/list/web-design/utah/small-business
+4. H1Site, one-page site price, validator grade B. https://h1site.com/en/site-web-petite-entreprise
+5. Pinnacle Business Systems, network assessment brief (2014), validator grade B (2014). https://www.pbsnow.com/wp-content/uploads/2014/11/L1-Network-Assessment-Services-Brief.pdf
+6. Aquent, DDI Network Engineer posting (Jul 2026), validator grade A. https://aquent.com/find-work/210793
+7. Insight Global, Sr Network Design Engineer DDI/Infoblox (Sep 2026), validator grade A. https://insightglobal.com/jobs/find_a_job/texas/houston/sr-network-design-engineer/job-556931/
+8. Upwork, network designers (US), validator grade B. https://www.upwork.com/hire/network-designers/us/
+9. Cleveroad, IT Consulting Rates (13 May 2026), validator grade B. https://www.cleveroad.com/blog/it-consulting-rates/
+10. ZipRecruiter, bash scripting and DNS listings (2026), validator grade B. https://www.ziprecruiter.com/n/Bash-Shell-Scripting-Jobs-Near-Me
+11. fratch.io, shell scripting day rates (Germany), validator grade C. https://fratch.io/en/technology/shell-scripting/stuttgart
+12. Great Lakes Advisory, SOP documentation ($950 per SOP), validator grade A. https://greatlakesadvisory.com/sop-documentation/
+13. BestWriting, EFA 2026 rate chart (technical documents), validator grade B. https://bestwriting.com/content-writing-rates
+14. StealthAgents, technical writer cost 2026, validator grade B. https://stealthagents.com/research/cost-of-hiring-a-technical-writer-2026/
+15. Axonbuild, website care plan prices read 1 Sep 2026, validator grade B. https://axonbuild.com/blog/website-maintenance-cost/
+16. Wbcom Designs, WordPress Care Plans, validator grade A. https://wbcomdesigns.com/downloads/category/services/
+17. Whito, UK care plan benchmark (GBP), validator grade C. https://whito.co.uk/?p=20481
+18. BLS OEWS May 2024 (via Wagedex mirror), validator grade A/B. https://wagedex.com/jobs/network-and-computer-systems-administrators/utah
+19. 4 Corner Resources, SLC web developer salary, validator grade B. https://www.4cornerresources.com/salary-data/web-developer/salt-lake-city-ut/
+20. Ruul, pricing freelance work (practitioner opinion), validator grade C. https://ruul.io/blog/price-freelance-work
+21. PayPal US merchant fees (updated 1 Oct 2026), validator grade A. https://www.paypal.com/us/business/paypal-business-fees
+22. Square fees and help, validator grade A. https://squareup.com/help/article/5068
+23. Wise Business pricing, receiving money, validator grade A. https://wise.com/in/pricing/business
+24. RedefineWeb, Utah small-business website packages, validator grade C. https://redefineweb.com/blog/utah-small-business-website-packages-proven-book-work/
+25. Upwork, posted bash and shell scripting jobs, validator grade B. https://www.upwork.com/freelance-jobs/bash/
+26. Fiverr, SOP and diagram gigs (global sellers), validator grade C. https://fiverr.com/laylah_168/create-professional-sop-workflow-checklist
+27. Consulting Success, consulting fees study, validator grade C. https://www.consultingsuccess.com/consulting-fees-study
+28. Reinvention Academy, 2026 consulting fees survey, validator grade C. https://chiefreinventionofficer.com/blog-page/what-are-consultants-charging-in-2026
+29. Plutio, freelance pricing models compared, validator grade C. https://www.plutio.com/freelancer-magazine/freelance-pricing-models-compared
+30. MacMillan Design LLC, support terms, validator grade A. https://macmillandesign.com/product/support/
+31. Universal Computing, website care SLA v1.8, validator grade A. https://universalcomputing.co.uk/website-care-support-service-level-agreement-sla/
+32. SmartHost, care plan service levels, validator grade B. https://smarthost.ie/?p=244379
+33. Hostiko, website maintenance plans, validator grade B. https://hostiko.co.ke/services/website-maintenance
+34. SoWebsites, care plans, validator grade B. https://sowebsites.co.za/services/care-plans
+35. Osom Studio, WordPress maintenance guide 2026, validator grade C. https://www.osomstudio.com/?p=3243
+
+## 7. Experiment method
+
+1. Change a price with `node scripts/pricing.mjs` (prompt mode), `--from <file>` (edit one file), or `--input <file>` (external json or csv). Add `--dry-run` first.
+2. Each change writes `pricing/worksheets/<date>-<offering>-<tier>.mdx` with the old and new price, hours, implied rate, market band with source grades, and an experiment tracker.
+3. After 10 quotes or 30 days, fill in the tracker and decide to keep, raise, lower, or fix the hours assumption.
+4. Heuristic, not research: if almost every quote is accepted without discussion, the price is probably too low.
+5. When the founding window ends (10 signed engagements or 6 months, whichever comes first), run `node scripts/pricing.mjs founding --off`; every managed file updates.
+
+## 8. Open items
+
+- Internal effort estimates per tier are my assumptions. Please confirm or correct them; the implied-rate column will update.
+- Revenue projections in the business plan still use v6.0 prices and need a rerun after the first quotes.
+- Design and Graphics prices are unchanged and still internal only. Earlier research suggested the logo price ($200) is below posted freelance prices.
+- Secondary Care Plans still use the old ladder.
+- Decide whether to sell an emergency call-out outside the support window (flat per incident) and at what price.
+- Restate the Fractional IT Advisory retainer ($950 a month for 8 remote hours) as a service level before selling it.
+- Confirm the capacity estimate for Care Plans once real clients exist.
+- Proposals need a written founding-rate term (first 10 signed engagements or 6 months, regular price shown) and the no-rollover rule.
+- Verify the unverified payment claims in section 4 before changing payment pages.
+- This is a pricing plan, not tax or legal advice.

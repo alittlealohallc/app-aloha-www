@@ -1,18 +1,27 @@
 {
-  "name": "apps-alittlealohallc-www",
-  "version": "1.0.0",
+  "name": "app-aloha-www",
+  "version": "2.3.0",
   "private": true,
-  "description": "A Little Aloha LLC marketing site — Tier 1 static build",
+  "description": "alittlealoha.pro - static site for A Little Aloha LLC (Tier 1: HTML, CSS, vanilla JS on Cloudflare Pages)",
+  "engines": {
+    "node": ">=24"
+  },
   "scripts": {
-    "dev": "npx wrangler pages dev public",
-    "deploy": "npx wrangler pages deploy public --project-name=alittlealohallc-www"
+    "dev": "wrangler pages dev public",
+    "lint:html": "html-validate public/index.html public/404.html",
+    "check:headers": "node scripts/check-headers.mjs",
+    "check:anchors": "node scripts/check-anchors.mjs",
+    "validate": "npm run lint:html && npm run check:headers && npm run check:anchors && npm run check:prices",
+    "lighthouse": "npx --yes @lhci/cli@0.15.1 autorun",
+    "hero": "bash scripts/fetch-hero.sh",
+    "deploy": "bash scripts/deploy.sh",
+    "check:prices": "node scripts/check-site-prices.mjs",
+    "pricing": "node scripts/pricing.mjs",
+    "check:pricing-sync": "node scripts/pricing.mjs check"
   },
   "devDependencies": {
-    "wrangler": "^4.120.0"
-  },
-  "allowScripts": {
-    "esbuild@0.28.1": true,
-    "workerd@1.20260811.1": true,
-    "fsevents@2.3.3": true
+    "html-validate": "11.16.2",
+    "sharp": "0.35.5",
+    "wrangler": "4.153.0"
   }
 }
