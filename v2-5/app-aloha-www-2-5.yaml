@@ -3,75 +3,83 @@
 # selected tier (marked below).
 
 # ── PROJECT IDENTITY (naming-conventions.md) ────────────────────────────────
-prefaceId: ""            # client | tools | template | apps | study | docs
-clientId: ""              # e.g. "utahfiber" or "alittlealohallc" for internal
-appId: ""                 # e.g. "landing", "docs", "portal"
+prefaceId: "app"            # client | tools | template | apps | study | docs
+clientId: "aloha"              # e.g. "utahfiber" or "alittlealohallc" for internal
+appId: "www"                 # e.g. "landing", "docs", "portal"
 tier: ""                  # 1 | 2 | 3
 
 # ── SITE METADATA ────────────────────────────────────────────────────────────
-site_name: ""
-site_tagline: ""
-site_description: ""      # ~150-160 chars, used in meta description
-domain: ""                 # custom domain, or leave blank for <project>.pages.dev
+site_name: "Pro Services With A Little Aloha"
+site_tagline: "Simple solutions to complex technical problems, with A Little Aloha"
+site_description: "Hosting, websites, code, documentation, and DNS/DHCP/IPAM engineering for small businesses. Flat fees, honest recommendations, and a free consultation."      # ~150-160 chars, used in meta description
+domain: "alittlealoha.pro"                 # custom domain, or leave blank for <project>.pages.dev
 
 # ── AUTHOR / OWNER INFORMATION ───────────────────────────────────────────────
-author_name: ""
-author_role: ""
-contact_email: ""
-linkedin_url: ""
-github_url: ""
+author_name: "Kent Schaeffer"
+author_role: "Founder & Principal Engineer"
+contact_email: "hello@alittlealoha.pro"
+site_url: "https://alittlealoha.pro"
+linkedin_url: "https://www.linkedin.com/company/a-little-aloha-llc"
+github_url: "https://github.com/alittlealohallc"
+location: "West Valley City, Utah, USA"
+maps_url: "https://maps.apple.com/?q=West+Valley+City,+Utah"
 
 # ── DESIGN (design-defaults.md) ──────────────────────────────────────────────
-design_source: ""          # "client-supplied" | one of: Aboard | Ui | Programa | Aker | Walden
+design_source: "client-supplied"
+variant: "Aurora v2.3"
+theme: "dark"
+logo: "brand/pro-with-a-little-aloha-clear-shadow.svg"   # logo only; no Charter or Sarina on the site
+box_style: "black 1px border, fill slightly lighter than page, colored light glowing behind (box-shadow)"
 colors:
-  primary: ""               # accent color hex, if the design has one
-  bg: ""
-  surface: ""
-  text: ""
-  text_muted: ""
-  border: ""
+  bg: "#0d1117"
+  box: "#161c25"
+  border: "#000000"
+  text: "#e6edf3"
+  text_muted: "#a8b2be"
+  primary: "#008000"
+  green: "#3fb950"
+  gold: "#f4b861"
+  purple: "#c58bff"
+  teal: "#2dd4bf"
 fonts:
-  heading: ""
-  body: ""
-  ui: ""                    # nav/button face, if distinct from body
+  heading: "Chakra Petch (self-hosted woff2, OFL)"
+  body: "Chakra Petch (self-hosted woff2, OFL)"
+hero_image:
+  source: "https://unsplash.com/photos/sea-waves-ceITO2rlDgc"
+  credit: "Silas Baisch, Unsplash License"
+  files: ["public/assets/img/hero-1600.webp", "public/assets/img/hero-800.webp"]
 
 # ── CONTENT SCOPE ─────────────────────────────────────────────────────────────
 pages:
-  - name: ""                 # e.g. "Home", "Services", "About", "Contact"
-    slug: ""
-fallback_contact_email: ""   # for error/fallback copy — ask, never guess (no-assumptions.md)
+  - name: "Home"
+    slug: "/"
+    sections: ["Hero", "Services", "Gallery", "Process", "FAQ", "Contact"]
+menu: ["Services", "Gallery", "Process", "FAQ", "Contact"]
+selling_points: ["Free consultation", "Written recommendation", "Full documentation", "You own it", "No ads, ever", "Minimal vendor lock-in", "Direct access to the engineer", "Optional Care Plans"]
+advertised_services: ["Internet Hosting", "Website Development", "Code and Automation", "Process and Documentation", "DDI (DNS, DHCP, IPAM)"]
 
 # ── CONTACT FORM (forms.md) — only fill if the site has one ─────────────────
 contact_form:
-  needed: false
-  fields: []                  # e.g. ["name", "email", "message"] — ask, don't assume
+   needed: true
+  fields: ["name", "email", "business", "service (checkboxes, multiple)", "message"]
+  service_options: ["Internet Hosting", "Website Development", "Code and Automation", "Process and Documentation", "DDI (DNS, DHCP, IPAM)", "Tech Package", "Care Plan", "Other - describe in Message"]
+  honeypot: "_gotcha inside a hidden div"
   file_upload_needed: false
-  integration_pattern: ""     # "basic-html" | "basic-html-file-upload" | "vanilla-js-ajax"
+  integration_pattern: "vanilla-js-ajax"
   formspree_endpoint: "https://formspree.io/f/xyegjpzq"   # default — only change if user gives a different form ID
 
-# ── TIER 2 ONLY: Astro/Starlight ─────────────────────────────────────────────
-# docs_structure:
-#   - section: ""
-#     pages: []
+# -- DEPLOYMENT ----------------------------------------------------------------
+github_repo: "https://github.com/alittlealohallc/app-aloha-www.git"
+github_repo_created: true
+cloudflare_project_name: "app-aloha-www"   # equals the repo name; must match wrangler.jsonc "name"
 
-# ── TIER 3 ONLY: components + backend ────────────────────────────────────────
-# components:
-#   - name: "web"
-#   - name: "api"
-#   - name: "admin"           # only if intake confirmed this is needed
-# auth_provider: ""            # "cloudflare-access" | "third-party" | "custom" (flag if custom)
-# database_needed: true
+# -- SECRETS -------------------------------------------------------------------
+secrets_store: "github-actions+wrangler"
 
-# ── DEPLOYMENT ────────────────────────────────────────────────────────────────
-cloudflare_project_name: ""   # <clientId>-<appId>, per naming-conventions.md
-github_repo_created: false     # true if repo already exists, false if this build generates the command
-
-# ── SECRETS APPROACH (security-and-secrets.md) ───────────────────────────────
-secrets_store: "github-actions+wrangler"   # default; change only if client requested an alternative
-
-# ── STANDARDS VERIFICATION (standards-checklist.md) ──────────────────────────
-standards_verified_on: ""      # date this build's standards check was run
-wcag_version_confirmed: ""
+# -- STANDARDS VERIFICATION ----------------------------------------------------
+standards_verified_on: "2026-10-30"
+wcag_version_confirmed: "2.2 AA (current W3C Recommendation; WCAG 3.0 still a draft)"
 core_web_vitals_confirmed: true
-wrangler_version_pinned: ""
-node_version_pinned: ""
+wrangler_version_pinned: "4.153.0"
+node_version_pinned: "24"
+
