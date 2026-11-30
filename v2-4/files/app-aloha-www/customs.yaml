@@ -1,0 +1,36 @@
+# Site and naming configuration (website-builder skill). Values only; no secrets.
+name: "A Little Aloha LLC"
+dba: "Pro Services With A Little Aloha"
+variant: "Aurora v2.4"
+tier: 1
+naming:
+  prefaceId: "app"
+  clientId: "aloha"
+  projectId: "www"
+  repo: "app-aloha-www"
+  pages_project: "app-aloha-www"
+domain: "alittlealoha.pro"
+contact_email: "hello@alittlealoha.pro"
+form:
+  provider: "Formspree"
+  endpoint: "https://formspree.io/f/xyegjpzq"
+  honeypot: "_gotcha"
+fonts: "Chakra Petch, self-hosted (OFL)"
+selling_points:
+  - "Free 90-minute consultation"
+  - "Written recommendation with a fixed price"
+  - "Full documentation"
+  - "You own it"
+  - "No ads on sites we build or host"
+  - "Minimal vendor lock-in (do not name technologies in client-facing copy)"
+pricing_display_policy: "One tabbed Services section with broad ranges and an Add to consultation checkbox on each card; founding price and regular price shown on intro-class offerings; Help Me Choose quiz returns a range; exact tiers only after consultation."
+pricing_source: "pricing/pricing-data.json (managed with node scripts/pricing.mjs; never edit prices by hand)"
+pricing_model: "v7.2: fixed price per solution or artifact (never hourly; effort estimates are an internal cross-check); founding prices 60% of regular for the first 10 signed engagements or 6 months, whichever comes first; all nine Care Plans are service levels with an SLA (reply) and SLOs (completion, restoration) in business days and an infrastructure and vendor caveat; emergency call-out $150 with a Care Plan, $400 without"
+payments:
+  published: ["Square (card, ACH invoice)", "PayPal"]
+  international: "Wise bank transfer"
+  not_published: ["cash (accepted privately)"]
+  dropped: ["Venmo"]
+  card_fees: "absorbed in price"
+standards_verified_on: "2026-11-08"
+wrangler_version_pinned: "4.153.0"

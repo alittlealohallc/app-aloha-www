@@ -1,0 +1,77 @@
+{
+ "docsRoot": "docs/business",
+ "skillEnv": "ALOHA_SKILL_DIR",
+ "skillDefault": "docs/skill/aloha-business-context",
+ "backupDir": ".pricing-backups",
+ "targets": [
+  {
+   "type": "public-json",
+   "file": "{www}/public/pricing.json"
+  },
+  {
+   "type": "html-cards",
+   "file": "{www}/public/index.html"
+  },
+  {
+   "type": "blocks",
+   "file": "{docs}/pricing-sheet.mdx",
+   "blocks": [
+    "public-mapping",
+    "care-plans",
+    "internal-offerings",
+    "internal-packages",
+    "support-window",
+    "emergency-callout"
+   ]
+  },
+  {
+   "type": "blocks",
+   "file": "{docs}/customer-pricing-sheet.mdx",
+   "blocks": [
+    "customer-packages",
+    "customer-care",
+    "customer-offerings",
+    "emergency-callout"
+   ]
+  },
+  {
+   "type": "blocks",
+   "file": "{docs}/business-plan.mdx",
+   "blocks": [
+    "plan-offerings",
+    "public-ranges",
+    "care-summary",
+    "revenue-projection"
+   ]
+  },
+  {
+   "type": "blocks",
+   "file": "{docs}/marketing-plan.mdx",
+   "blocks": [
+    "service-areas",
+    "public-ranges",
+    "care-summary"
+   ]
+  },
+  {
+   "type": "blocks",
+   "file": "{docs}/pricing-strategy-plan.mdx",
+   "blocks": [
+    "plan-offerings",
+    "care-summary"
+   ]
+  },
+  {
+   "type": "blocks",
+   "file": "{skill}/references/pricing.md",
+   "blocks": [
+    "public-ranges",
+    "care-summary",
+    "skill-offerings",
+    "internal-packages",
+    "emergency-callout"
+   ],
+   "optional": true
+  }
+ ]
+}
