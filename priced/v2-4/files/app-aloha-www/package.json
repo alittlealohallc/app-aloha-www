@@ -1,0 +1,26 @@
+{
+  "name": "app-aloha-www",
+  "version": "2.4.0",
+  "private": true,
+  "description": "alittlealoha.pro - static site for A Little Aloha LLC (Tier 1: HTML, CSS, vanilla JS on Cloudflare Pages)",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "dev": "wrangler pages dev public",
+    "dev:https": "wrangler pages dev public --local-protocol https",
+    "lint:html": "html-validate public/index.html public/404.html",
+    "check:headers": "node scripts/check-headers.mjs",
+    "check:anchors": "node scripts/check-anchors.mjs",
+    "check:prices": "node scripts/check-site-prices.mjs",
+    "check:pricing-sync": "node scripts/pricing.mjs check",
+    "validate": "npm run lint:html && npm run check:headers && npm run check:anchors && npm run check:prices",
+    "lighthouse": "npx --yes @lhci/cli@0.15.1 autorun",
+    "pricing": "node scripts/pricing.mjs",
+    "hero": "bash scripts/fetch-hero.sh",
+    "deploy": "bash scripts/deploy.sh"
+  },
+  "devDependencies": {
+    "html-validate": "11.16.2",
+    "sharp": "0.35.5",
+    "wrangler": "4.153.0"
+  }
+}

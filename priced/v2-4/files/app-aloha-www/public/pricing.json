@@ -1,0 +1,309 @@
+{
+ "levels": [
+  "Value",
+  "Pro",
+  "Business",
+  "Enterprise"
+ ],
+ "founding": {
+  "active": true,
+  "clients": 10,
+  "months": 6
+ },
+ "categories": [
+  {
+   "id": "websites",
+   "label": "Websites",
+   "form": "Website Development",
+   "unit": "",
+   "offerings": [
+    {
+     "id": "site-package",
+     "label": "Website Package",
+     "class": "intro",
+     "tiers": [
+      600,
+      900,
+      1300,
+      4000
+     ],
+     "regular": [
+      1000,
+      1500,
+      2200,
+      4000
+     ]
+    },
+    {
+     "id": "site-custom",
+     "label": "Website Development & Hosting",
+     "class": "intro",
+     "tiers": [
+      700,
+      1200,
+      1900,
+      5000
+     ],
+     "regular": [
+      1200,
+      2000,
+      3200,
+      5000
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hosting",
+   "label": "Hosting & DNS",
+   "form": "Internet Hosting",
+   "unit": "",
+   "offerings": [
+    {
+     "id": "host-setup",
+     "label": "Hosting Setup & Migration",
+     "class": "intro",
+     "tiers": [
+      240,
+      400,
+      650,
+      2000
+     ],
+     "regular": [
+      400,
+      700,
+      1100,
+      2000
+     ]
+    },
+    {
+     "id": "dns-plan",
+     "label": "DNS/Domain Architecture Services",
+     "class": "professional",
+     "tiers": [
+      150,
+      350,
+      550,
+      900
+     ],
+     "regular": [
+      150,
+      350,
+      550,
+      900
+     ]
+    },
+    {
+     "id": "linux",
+     "label": "Linux Server Setup",
+     "class": "professional",
+     "tiers": [
+      350,
+      550,
+      900,
+      1800
+     ],
+     "regular": [
+      350,
+      550,
+      900,
+      1800
+     ]
+    }
+   ]
+  },
+  {
+   "id": "code",
+   "label": "Code & Automation",
+   "form": "Code and Automation",
+   "unit": "",
+   "offerings": [
+    {
+     "id": "code-review",
+     "label": "Code Review & Automation",
+     "class": "professional",
+     "tiers": [
+      200,
+      400,
+      800,
+      2000
+     ],
+     "regular": [
+      200,
+      400,
+      800,
+      2000
+     ]
+    }
+   ]
+  },
+  {
+   "id": "docs",
+   "label": "Documentation",
+   "form": "Process and Documentation",
+   "unit": "",
+   "offerings": [
+    {
+     "id": "docs",
+     "label": "Process & Documentation",
+     "class": "professional",
+     "tiers": [
+      180,
+      450,
+      1100,
+      2500
+     ],
+     "regular": [
+      180,
+      450,
+      1100,
+      2500
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ddi",
+   "label": "DDI",
+   "form": "DDI (DNS, DHCP, IPAM)",
+   "unit": "",
+   "offerings": [
+    {
+     "id": "ddi-audit",
+     "label": "DDI Infrastructure Audit",
+     "class": "professional",
+     "tiers": [
+      250,
+      650,
+      1250,
+      3000
+     ],
+     "regular": [
+      250,
+      650,
+      1250,
+      3000
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Tech Review",
+   "form": "Tech Package",
+   "unit": "",
+   "offerings": [
+    {
+     "id": "tech-package",
+     "label": "Tech Package",
+     "class": "intro",
+     "tiers": [
+      180,
+      360,
+      700,
+      2500
+     ],
+     "regular": [
+      300,
+      600,
+      1200,
+      2500
+     ]
+    }
+   ]
+  },
+  {
+   "id": "care",
+   "label": "Care Plans",
+   "form": "Care Plan",
+   "unit": "month",
+   "offerings": [
+    {
+     "id": "care-hosting",
+     "label": "Hosting Care Plan",
+     "class": "professional",
+     "tiers": [
+      100,
+      200,
+      400,
+      800
+     ],
+     "regular": [
+      100,
+      200,
+      400,
+      800
+     ]
+    },
+    {
+     "id": "care-website",
+     "label": "Website Care Plan",
+     "class": "professional",
+     "tiers": [
+      100,
+      200,
+      400,
+      800
+     ],
+     "regular": [
+      100,
+      200,
+      400,
+      800
+     ]
+    },
+    {
+     "id": "care-writing",
+     "label": "Technical Writing Care Plan",
+     "class": "professional",
+     "tiers": [
+      100,
+      200,
+      400,
+      800
+     ],
+     "regular": [
+      100,
+      200,
+      400,
+      800
+     ]
+    },
+    {
+     "id": "care-code",
+     "label": "Code & Automation Care Plan",
+     "class": "professional",
+     "tiers": [
+      100,
+      200,
+      400,
+      800
+     ],
+     "regular": [
+      100,
+      200,
+      400,
+      800
+     ]
+    },
+    {
+     "id": "care-ddi",
+     "label": "DDI Support Care Plan",
+     "class": "professional",
+     "tiers": [
+      100,
+      200,
+      400,
+      800
+     ],
+     "regular": [
+      100,
+      200,
+      400,
+      800
+     ]
+    }
+   ]
+  }
+ ]
+}
