@@ -25,9 +25,9 @@ location: "West Valley City, Utah, USA"
 maps_url: "https://maps.apple.com/?q=West+Valley+City,+Utah"
 
 # ── DESIGN (design-defaults.md) ──────────────────────────────────────────────
-design_source: "client-supplied"
+design_sources: [ "https://moonlitmedia.com/the-top-5-must-have-features-for-modern-websites-in-2025/", "https://www.upwork.com/resources/must-have-website-features", "https://www.convergine.com/blog/5-most-essential-elements-of-a-successful-website/"]
 variant: "Aurora v2.3"
-theme: "dark"
+theme: ["dark", "light"]
 logo: "brand/pro-with-a-little-aloha-clear-shadow.svg"   # logo only; no Charter or Sarina on the site
 box_style: "black 1px border, fill slightly lighter than page, colored light glowing behind (box-shadow)"
 colors:
